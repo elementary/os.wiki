@@ -53,4 +53,4 @@ The user has not expressed a specific preference for UI styling. As such, the ap
 
 #### `dark`
 
-The user has explicitly expressed that they prefer dark styled user interfaces. Consequently, the app should render itself in a dark style. Care should be taken so that the app UI is still contrast-compliant, possibly desaturated accent colors to increase contrast and legibility.
+The user has explicitly expressed that they prefer dark styled user interfaces. Consequently, the app should render itself in a dark style. Care should be taken so that the app UI is still contrast-compliant, for example by using desaturated accent colors to increase contrast and legibility.
