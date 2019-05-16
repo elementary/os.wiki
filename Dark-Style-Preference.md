@@ -1,8 +1,8 @@
-# FreeDesktop.org Dark Style Preference Spec (Draft)
+# FreeDesktop.org Dark Style Preference (Draft)
 
-This document describes a method for a desktop environment and apps to set and read a user preference for a dark style.
+This is a proposal for inclusion at FreeDesktop.org. An implementation is currently in progress for [elementary OS](https://elementary.io) and the Pantheon desktop environment. This document describes a method for a desktop environment and apps to set and read a user preference for a dark style.
 
-Heavily inspired by the draft web specification: https://drafts.csswg.org/mediaqueries-5/#descdef-media-prefers-color-scheme
+Heavily inspired by [the draft CSS web specification](https://drafts.csswg.org/mediaqueries-5/#descdef-media-prefers-color-scheme).
 
 ## Authors
 
