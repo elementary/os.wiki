@@ -1,0 +1,50 @@
+# FreeDesktop.org Dark Style Preference Spec (Draft)
+
+This document describes a method for a desktop environment and apps to set and read a user preference for a dark style.
+
+Heavily inspired by the draft web specification: https://drafts.csswg.org/mediaqueries-5/#descdef-media-prefers-color-scheme
+
+## Authors
+
+- Cassidy James Blaede <cassidy@elementary.io>
+
+## Introduction
+
+Users may prefer their desktop and apps to use a dark style where supported. Rather than force this on all apps at the toolkit level, desktops should note a user preference for dark styles, and apps should read this preference then choose how to adapt their UI in response.
+
+## Version 1.0 (draft)
+
+### Schema
+
+The dark preference should be implemented as the following scheme in GSettings:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="color-schemes">
+    <value nick="no-preference" value="0" />
+    <value nick="dark" value="1" />
+  </enum>
+  <schema path="/org/freedesktop/" id="org.freedesktop">
+    <key name="prefers-color-scheme" enum="color-schemes">
+      <default>"no-preference"</default>
+      <summary>Prefers color scheme</summary>
+      <description>Preferred visual style for system components like the Panel indicators. Possible values are “no-preference” and “dark”. Future values might include “light”.</description>
+    </key>
+  </schema>
+</schemalist>
+```
+
+The key is intentionally an `enum` instead of boolean to allow for future expansion if desired.
+
+### App Behavior
+
+Apps should bind to this setting, appropriately updating their styling in response to changes.
+
+#### `no-preference`
+
+The user has not expressed a specific preference for UI styling. As such, the app should use its normal styling, whether that is light or dark.
+
+#### `dark`
+
+The user has explicitly expressed that they prefer dark styled user interfaces. Consequently, the app should render itself in a dark style. Care should be taken so that the app UI is still contrast-compliant, possibly desaturated accent colors to increase contrast and legibility.
