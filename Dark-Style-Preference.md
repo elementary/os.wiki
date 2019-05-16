@@ -14,6 +14,8 @@ Users may prefer their desktop and apps to use a dark style where supported. Rat
 
 ## Version 1.0 (draft)
 
+May 16, 2019
+
 ### Schema
 
 The dark preference should be implemented as the following scheme in GSettings:
@@ -54,3 +56,7 @@ The user has not expressed a specific preference for UI styling. As such, the ap
 #### `dark`
 
 The user has explicitly expressed that they prefer dark styled user interfaces. Consequently, the app should render itself in a dark style. Care should be taken so that the app UI is still contrast-compliant, for example by using desaturated accent colors to increase contrast and legibility.
+
+---
+
+See also: [The Need for a FreeDesktop Dark Style Preference](https://medium.com/@cassidyjames/the-need-for-a-freedesktop-dark-style-preference-614f501ae4ca)
