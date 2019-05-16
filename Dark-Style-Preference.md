@@ -37,6 +37,12 @@ The dark preference should be implemented as the following scheme in GSettings:
 
 The key is intentionally an `enum` instead of boolean to allow for future expansion if desired.
 
+### Desktop Environment Behavior
+
+Desktops may offer this preference to users in their standard desktop settings/preferences UI. Note that it is not explicitly a choice between "light" or "dark", as media or content-centric apps may still render dark when `no-preference` is set.
+
+Instead, desktops should present this to users as a "Prefer dark style" toggle, or similar. 
+
 ### App Behavior
 
 Apps should bind to this setting, appropriately updating their styling in response to changes.
