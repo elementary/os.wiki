@@ -12,10 +12,11 @@ Heavily inspired by [the draft CSS web specification](https://drafts.csswg.org/m
 
 Users may prefer their desktop and apps to use a dark style where supported. Rather than force this on all apps at the toolkit level, desktops should note a user preference for dark styles, and apps should read this preference then choose how to adapt their UI in response.
 
-## Version 1.0 (draft)
+## Version 1.1 (draft)
 
-May 16, 2019
+Sep 13, 2019
 
+<!--
 ### Schema
 
 The dark preference should be implemented as the following scheme in GSettings:
@@ -31,31 +32,38 @@ The dark preference should be implemented as the following scheme in GSettings:
     <key name="prefers-color-scheme" enum="color-schemes">
       <default>"no-preference"</default>
       <summary>Prefers color scheme</summary>
-      <description>Preferred visual style for system components like the Panel indicators. Possible values are “no-preference” and “dark”. Future values might include “light”.</description>
+      <description>Preferred visual style for system components like the Panel indicators. Possible values are “no-preference” and “dark”.</description>
     </key>
   </schema>
 </schemalist>
 ```
 
 The key is intentionally an `enum` instead of boolean to allow for future expansion if desired.
+-->
 
 ### Desktop Environment Behavior
 
-Desktops may offer this preference to users in their standard desktop settings/preferences UI. Note that it is not explicitly a choice between "light" or "dark", as media or content-centric apps may still render dark when `no-preference` is set.
+Desktops may offer a preference for a dark style to users in their standard desktop settings/preferences UI. Note that it is **not** explicitly a choice between "light" or "dark", as media or content-centric apps may still render dark when a dark preference is not explicitly set.
 
-Instead, desktops should present this to users as a "Prefer dark style" toggle, or similar. 
+Consequently, desktops should present this to users as a "Prefer dark style" toggle (or similar) with appropriate copy detailing what it might affect. 
+
+### Toolkit Behavior
+
+…
 
 ### App Behavior
 
-Apps should bind to this setting, appropriately updating their styling in response to changes.
+Apps should bind to this preference, appropriately updating their styling in response to changes. If an app provides an in-app toggle that includes a dark style, the app should also provide a "follow system preference" setting that is enabled by default.
 
-#### `no-preference`
+#### No dark preference
 
-The user has not expressed a specific preference for UI styling. As such, the app should use its normal styling, whether that is light or dark.
+The user has not expressed a specific preference for UI styling. As such, the app should use its normal styling, whether that is light or dark. For example, document-centric apps should remain light, and media-centric apps should remain dark.
 
-#### `dark`
+#### Dark preference
 
 The user has explicitly expressed that they prefer dark styled user interfaces. Consequently, the app should render itself in a dark style. Care should be taken so that the app UI is still contrast-compliant, for example by using desaturated accent colors to increase contrast and legibility.
+
+If the app is already dark or using otherwise custom styling where a dark style does not make sense, it can safely ignore this preference.
 
 ---
 
