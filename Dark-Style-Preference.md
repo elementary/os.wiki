@@ -50,6 +50,13 @@ Type: enum
 Values: no-preference | dark
 ```
 
+Provide a method for developers to either manually set their own preference or react to changes in user preference:
+```
+Name: application-prefer-color-scheme
+Type: enum
+Values: no-preference | dark
+```
+
 Toolkits **should not** automatically render the UI in a dark style in response to this user preference; Apps must **Opt In**
 
 ### App Behavior
