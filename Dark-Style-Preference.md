@@ -1,26 +1,34 @@
 # FreeDesktop.org Dark Style Preference (Draft)
 
-This is a proposal for inclusion at FreeDesktop.org. An implementation is currently in progress for [elementary OS](https://elementary.io) and the Pantheon desktop environment. This document describes a method for desktop environments, toolkits, and apps to implement and react to a user preference for a dark style.
+An FD.o Proposal for detecting a user's desire for apps to use a dark color scheme. Describes a method for desktop environments, toolkits, and apps to implement and react to a user preference for a dark style. Feedback and discussion on the implementation is welcome.
+
+An implementation is currently in progress for [elementary OS](https://elementary.io) and the Pantheon desktop environment. 
 
 Inspired by [the draft CSS web specification](https://drafts.csswg.org/mediaqueries-5/#descdef-media-prefers-color-scheme) and Cassidy’s [The Need for a FreeDesktop Dark Style Preference talk](https://cassidyjames.com/talks/fdo-dark-style/).
 
 ## Authors
 
 - Cassidy James Blaede <cassidy@elementary.io>
-
-## Introduction
-
-Users may prefer their desktop and apps to use a dark style where supported. Rather than force this on all apps at the toolkit level, desktops should note a user preference for dark styles, apps should read this preference choose how to adapt their UI in response, and toolkits should make this easier for apps to do.
+- Daniel Foré <daniel@elementary.io
 
 ## Version 1.1 (draft)
 
 _Sep 13, 2019_
 
-This version of the proposal focuses on standardizing the **behavior** of different components rather than the exact implementation. Feedback and discussion on the implementation is welcome.
+### Desktop Agnostic
+Store a user's preference for a dark color scheme
 
-### Desktop Environment Behavior
+```
+Name: prefers-color-scheme
+Type: enum
+Values: no-preference | dark
+```
 
-Desktops may offer a preference for a dark style to users in their standard desktop settings/preferences UI. Note that it is **not** explicitly a choice between "light" or "dark", as media or content-centric apps may still render dark when a dark preference is not explicitly set.
+### Desktop Environments
+
+Optionally display a setting for a dark style.
+
+Note that it is **not** explicitly a choice between "light" or "dark", as media or content-centric apps may still render dark when a dark preference is not explicitly set.
 
 Consequently, desktops should present this to users as a "Prefer dark style" toggle (or similar) with appropriate copy detailing what it might affect.
 
@@ -28,7 +36,21 @@ For system-level "shell" UI, the system can choose what to do in response to thi
 
 ### Toolkit Behavior
 
-The toolkit may read this user preference and expose it to apps built with the toolkit via a property, i.e. a `user-prefers-dark-style` flag. Toolkits **should not** automatically render the UI in a dark style in response to this user preference, as apps must be able to choose what to do in response.
+Translate the desktop agnostic key into a property:
+```
+Name: prefers-color-scheme
+Type: enum
+Values: no-preference | dark
+```
+
+Provide a signal or hook:
+```
+Name: color-scheme-preference-changed
+Type: enum
+Values: no-preference | dark
+```
+
+Toolkits **should not** automatically render the UI in a dark style in response to this user preference; Apps must **Opt In**
 
 ### App Behavior
 
