@@ -19,6 +19,8 @@ Create some XML like this:
 https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Changelog+contents
 ```
 
+(REST API ffr: https://developer.github.com/v3/repos/releases/#create-a-release)
+
 # Update Debian Changelog
 
 ```bash
