@@ -47,5 +47,5 @@ mv deb-packaging/debian appcenter/
 cd appcenter 
 debuild -S -sd
 cd ..
-dput pa:elementary-os/stable appcenter_3.1.1_source.changes
+dput ppa:elementary-os/stable appcenter_3.1.1_source.changes
 ```
