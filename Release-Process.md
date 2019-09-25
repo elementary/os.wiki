@@ -12,8 +12,10 @@ https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Cha
 ```bash
 # Create a versioned release, without changing the maintainer, and the first line of the changelog
 dch -mv 1.0.1 changelog contents
+
 # Append another list item to the changelog
 dch -a more changelog contents
+
 # Set the release channel/distro
 dch -r bionic
 ```
