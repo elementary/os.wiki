@@ -20,7 +20,7 @@ dch -a more changelog contents
 dch -r bionic
 
 # Commit and Push
-git commit -am "Release 1.01"
+git commit -am "Release 1.0.1"
 git push
 ```
 
