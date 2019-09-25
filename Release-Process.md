@@ -39,3 +39,13 @@ git push
 ```
 
 # Trigger a Launchpad Build
+```bash
+cd /tmp
+git clone --single-branch git@github.com:elementary/appcenter
+git clone --single-branch --branch deb-packaging git@github.com:elementary/appcenter deb-packaging
+mv deb-packaging/debian appcenter/
+cd appcenter 
+debuild -S -sd
+cd ..
+dput pa:elementary-os/stable appcenter_3.1.1_source.changes
+```
