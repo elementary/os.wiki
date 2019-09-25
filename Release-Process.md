@@ -18,6 +18,10 @@ dch -a more changelog contents
 
 # Set the release channel/distro
 dch -r bionic
+
+# Commit and Push
+git commit -am "Release 1.01"
+git push
 ```
 
 # Trigger a Launchpad Build
