@@ -1,5 +1,17 @@
 # Update AppData Release Tag
 
+Create some XML like this:
+```xml
+<release version="1.0.1" date="2019-09-25" urgency="medium">
+  <description>
+    <ul>
+      <li>changelog contents</li>
+      <li>More changelog contents</li>
+    </ul>
+  </description>
+</release>
+```
+
 
 # Create a GitHub Release Tag
 
