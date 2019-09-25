@@ -3,8 +3,12 @@
 
 # Create a GitHub Release Tag
 
+```
+https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Changelog+contents
+```
 
 # Update Debian Changelog
+
 ```
 dch -mv 1.0.1 changelog contents
 dch -a more changelog contents
