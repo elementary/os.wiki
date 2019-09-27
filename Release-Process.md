@@ -62,7 +62,7 @@ Use the web UI, point to the master branch, and summarize the changes.
 
 ### CI :robot:
 
-1. CI updates the Debian changelog in the deb-packaging branch
+1. CI updates the Debian changelog in the `deb-packaging` branch
 2. CI tags the x.y.z version on `master`, the x.y.z-debian version on `deb-packaging`, and creates a new GitHub Release
 3. CI pushes a next-version commit to master including a patch version bump in meson and AppData
 
