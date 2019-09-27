@@ -51,13 +51,13 @@ Use the web UI, point to the master branch, and summarize the changes.
 2. Ensure the AppData contains relevant release notes in the PR
 3. PR is reviewed, approved, and merged
 
-# CI :robot:
+### CI :robot:
 
 1. Updates translation files when there are string changes
 
 ## Release Time
 
-### Human(s) :woman_technologist:
+### Humans :woman_technologist:
 
 1. Create a release PR 
 2. Fill out the PR template:
