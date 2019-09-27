@@ -1,4 +1,6 @@
-# Update AppData Release Tag
+# Currently :disappointed_relieved: 
+
+## Update AppData Release Tag
 
 Create some XML like this:
 ```xml
@@ -12,8 +14,54 @@ Create some XML like this:
 </release>
 ```
 
+## Update Debian Changelog
 
-# Create a GitHub Release Tag
+In the `debian` branch:
+
+```bash
+# Create a versioned release, without changing the maintainer, and the first line of the changelog
+dch -mv 1.0.1 changelog contents
+
+## Append another list item to the changelog, without changing the maintainer
+dch -ma more changelog contents
+
+## Set the release channel/distro, without changing the maintainer
+dch -mr bionic
+
+## Commit and Push
+git commit -am "Release 1.0.1"
+git push
+```
+
+## Create a GitHub Release
+
+Use the web UI, point to the master branch, and summarize the changes.
+
+## Manually Trigger a Launchpad Build
+
+…
+
+# Ideal :sparkles::robot::sparkles:
+
+## Normal Development
+
+1. Create a pull request with a new feature or fix
+2. Ensure the AppData contains relevant release notes in the PR
+3. PR is reviewed, approved, and merged
+
+## Release Time
+
+1. Maintainer creates a release PR that verifies the versioning for the new release (i.e. if it's a x.y.patch or a x.minor.0 bump)
+2. PR is reviewed, approved, and merged
+3. CI updates the Debian changelog in the deb-packaging branch
+4. CI tags the x.y.z version on `master`, the x.y.z-debian version on `deb-packaging`, and creates a new GitHub Release
+5. CI pushes a next-version commit to master including a patch version bump in meson and AppData
+
+---
+
+# Automation Notes
+
+## Triggering a GitHub Release
 
 ```
 https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Changelog+contents
@@ -21,24 +69,8 @@ https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Cha
 
 (REST API ffr: https://developer.github.com/v3/repos/releases/#create-a-release)
 
-# Update Debian Changelog
+## Triggering a Launchpad build
 
-```bash
-# Create a versioned release, without changing the maintainer, and the first line of the changelog
-dch -mv 1.0.1 changelog contents
-
-# Append another list item to the changelog, without changing the maintainer
-dch -ma more changelog contents
-
-# Set the release channel/distro, without changing the maintainer
-dch -mr bionic
-
-# Commit and Push
-git commit -am "Release 1.0.1"
-git push
-```
-
-# Trigger a Launchpad Build
 ```bash
 cd /tmp
 git clone --single-branch git@github.com:elementary/appcenter
