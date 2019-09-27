@@ -53,8 +53,12 @@ Use the web UI, point to the master branch, and summarize the changes.
 
 ### Human(s) :woman_technologist:
 
-1. Create a release PR and verify the versioning for the new release (i.e. if it's a x.y.patch or a x.minor.0 bump)
-2. PR is reviewed, approved, and merged
+1. Create a release PR 
+2. Fill out the PR template:
+  - Verify the versioning for the new release (i.e. if it's a x.y.patch or x.minor.z bump)
+  - Verify screenshots, AppData, etc.
+  - Bump the release date in AppData
+3. PR is reviewed, approved, and merged
 
 ### CI :robot:
 
