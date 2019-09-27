@@ -62,9 +62,11 @@ Use the web UI, point to the master branch, and summarize the changes.
 
 ### CI :robot:
 
-1. CI updates the Debian changelog in the `deb-packaging` branch
-2. CI tags the x.y.z version on `master`, the x.y.z-debian version on `deb-packaging`, and creates a new GitHub Release
-3. CI pushes a next-version commit to master including a patch version bump in meson and AppData
+1. Updates the Debian changelog in the `deb-packaging` branch
+2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
+3. Tags the `x.y.z-debian` version on the `deb-packaging` branch
+4. Pushes a next-version commit to master including a patch version bump in Meson and AppData
+5. Triggers a build on Launchpad
 
 ---
 
