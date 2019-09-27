@@ -45,9 +45,15 @@ Use the web UI, point to the master branch, and summarize the changes.
 
 ## Normal Development
 
+### Humans :woman_technologist:
+
 1. Create a pull request with a new feature or fix
 2. Ensure the AppData contains relevant release notes in the PR
 3. PR is reviewed, approved, and merged
+
+# CI :robot:
+
+1. Updates translation files when there are string changes
 
 ## Release Time
 
