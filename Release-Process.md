@@ -41,6 +41,8 @@ Use the web UI, point to the master branch, and summarize the changes.
 
 …
 
+---
+
 # Ideal :sparkles::robot::sparkles:
 
 ## Normal Development
