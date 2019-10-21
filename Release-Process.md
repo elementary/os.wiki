@@ -66,7 +66,7 @@ Use the web UI, point to the master branch, and summarize the changes.
    - Verify the versioning for the new release (i.e. if it's a x.y.patch or x.minor.z bump)
    - Verify screenshots, AppData, etc.
    - Bump the release date in AppData
-3. The release PR should automatically have a label called `Release` thanks to the PR template.
+   - make sure the PR has a label called `Release`. This should get auto-set by the PR template.
 3. PR is reviewed, approved, and merged.
 
 ### CI :robot:
