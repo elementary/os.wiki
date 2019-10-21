@@ -66,7 +66,8 @@ Use the web UI, point to the master branch, and summarize the changes.
    - Verify the versioning for the new release (i.e. if it's a x.y.patch or x.minor.z bump)
    - Verify screenshots, AppData, etc.
    - Bump the release date in AppData
-3. PR is reviewed, approved, and merged with a merge commit containing the keyword '[release]'
+3. The release PR should automatically have a label called `Release` thanks to the PR template.
+3. PR is reviewed, approved, and merged.
 
 ### CI :robot:
 
@@ -74,7 +75,7 @@ Use the web UI, point to the master branch, and summarize the changes.
 2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
 3. Tags the `x.y.z-debian` version on the `deb-packaging` branch
 4. Pushes a next-version commit to master including a patch version bump in Meson and AppData
-5. Merges the `master` branch into the `stable` branch to enable stable launchpad builds
+5. Merges the `master` branch into the user-defined stable branch (eg. `juno`) to enable stable launchpad builds
 
 ---
 
