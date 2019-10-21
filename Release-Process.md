@@ -91,6 +91,8 @@ https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Cha
 
 ## Triggering a Launchpad build
 
+There are two ways we can go about this. One is using `dput` for a "push" method:
+
 ```bash
 cd /tmp
 git clone --single-branch git@github.com:elementary/appcenter
@@ -101,3 +103,9 @@ debuild -S -sd
 cd ..
 dput ppa:elementary-os/stable appcenter_3.1.1_source.changes
 ```
+
+Another (which is what we'll actually do) is to set up daily builds using Launchpad recipes for a non-master git branch. So to summarize:
+
+1. Create or fast forward a release branch (aka step 5 of automated release process)
+2. Use Launchpad automatic git imports
+3. Use launchpad recipes to "daily" build the release branch in the stable PPA. (But since this branch is not updated daily, it'll only build release commits)
