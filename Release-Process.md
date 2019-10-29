@@ -1,65 +1,34 @@
-# Currently :disappointed_relieved: 
+There are 2 stages to the release process: 
+1. [Normal Development](#normal-development)
+2. [Release Time](#release-time)
 
-## Update AppData Release Tag
+# Normal Development
 
-Create some XML like this:
-```xml
-<release version="1.0.1" date="2019-09-25" urgency="medium">
-  <description>
-    <ul>
-      <li>changelog contents</li>
-      <li>More changelog contents</li>
-    </ul>
-  </description>
-</release>
-```
-
-## Update Debian Changelog
-
-In the `debian` branch:
-
-```bash
-# Create a versioned release, without changing the maintainer, and the first line of the changelog
-dch -Mv 1.0.1 changelog contents
-
-## Append another list item to the changelog, without changing the maintainer
-dch -Ma more changelog contents
-
-## Set the release channel/distro, without changing the maintainer
-dch -Mr bionic
-
-## Commit and Push
-git commit -am "Release 1.0.1"
-git push
-```
-
-## Create a GitHub Release
-
-Use the web UI, point to the master branch, and summarize the changes.
-
-## Manually Trigger a Launchpad Build
-
-…
-
----
-
-# Ideal :sparkles::robot::sparkles:
-
-## Normal Development
-
-### Humans :woman_technologist:
+## Humans :woman_technologist:
 
 1. Create a pull request with a new feature or fix
 2. Ensure the AppData contains relevant release notes in the PR
+
+    Example:
+    ```xml
+    <release version="1.0.1" date="2019-09-25" urgency="medium">
+      <description>
+        <ul>
+          <li>changelog contents</li>
+          <li>More changelog contents</li>
+        </ul>
+      </description>
+    </release>
+    ```
 3. PR is reviewed, approved, and merged
 
-### CI :robot:
+## CI :robot:
 
-1. Updates translation files when there are string changes
+1. Updates translation files when there are string changes (in-progress, not available yet)
 
-## Release Time
+# Release Time
 
-### Humans :woman_technologist:
+## Humans :woman_technologist:
 
 1. Create a release PR based off of the master branch
 2. Fill out the PR template:
@@ -67,9 +36,9 @@ Use the web UI, point to the master branch, and summarize the changes.
    - Verify screenshots, AppData, etc.
    - Bump the release date in AppData
    - Verify that the PR has a label called `Release` (should be auto-set by the PR template)
-3. PR is reviewed, approved, and merged.
+3. PR is reviewed, approved, and merged
 
-### CI :robot:
+## CI :robot:
 
 1. Updates the Debian changelog in the `deb-packaging` branch
 2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
@@ -91,20 +60,7 @@ https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Cha
 
 ## Triggering a Launchpad build
 
-There are two ways we can go about this. One is using `dput` for a "push" method:
-
-```bash
-cd /tmp
-git clone --single-branch git@github.com:elementary/appcenter
-git clone --single-branch --branch deb-packaging git@github.com:elementary/appcenter deb-packaging
-mv deb-packaging/debian appcenter/
-cd appcenter 
-debuild -S -sd
-cd ..
-dput ppa:elementary-os/stable appcenter_3.1.1_source.changes
-```
-
-Another (which is what we'll actually do) is to set up daily builds using Launchpad recipes for a non-master git branch. So to summarize:
+For elementary projects, each repo uses Launchpad recipes to create daily builds from the master git branch and stable builds from the user-defined stable git branch (e.g. `juno`) . So to summarize:
 
 1. Create or fast forward a release branch (aka step 5 of automated release process)
 2. Use Launchpad automatic git imports
