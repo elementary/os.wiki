@@ -41,7 +41,9 @@ There's a handful of setup on GitHub and Launchpad necessary for this workflow.
   
     This process makes for less work at release time, plus allows time for the release description to get translated before the release
 
-3. PR is reviewed, approved, and merged
+3. Update screenshots if the UI has changed as a result of the PR
+
+4. PR is reviewed, approved, and merged
 
 ### CI/CD :robot:
 
