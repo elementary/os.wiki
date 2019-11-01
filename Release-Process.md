@@ -1,4 +1,4 @@
-There are 2 stages to the release process: 
+There are 2 stages to the package release process: 
 1. [Normal Development](#normal-development)
 2. [Release Time](#release-time)
 
