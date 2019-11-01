@@ -1,6 +1,25 @@
-There are 2 stages to the package release process: 
-1. [Normal Development](#normal-development)
-2. [Release Time](#release-time)
+- [Setup Requirements](#setup-requirements)
+- [Normal Development](#normal-development)
+- [Release Time](#release-time)
+
+---
+
+## Setup Requirements
+
+There's a handful of setup on GitHub and Launchpad necessary for this workflow.
+
+### GitHub
+
+- [ ] Add the [Release Action](https://github.com/elementary/actions/tree/master/release) to the repo
+- [ ] Add the @elementaryBot `GIT_USER_TOKEN` to the repo's secrets
+- [ ] Add the [PR template](https://github.com/elementary/.github/blob/master/.github/PULL_REQUEST_TEMPLATE/release.md) to the `.github/PULL_REQUEST_TEMPLATE/` folder
+
+### Launchpad
+
+- [ ] Set up a daily build recipe to import and build the `master` branch from git into the daily PPA
+- [ ] Set up a daily build recipe to import and build the stable branch from git into the stable PPA
+
+---
 
 ## Normal Development
 
@@ -43,10 +62,10 @@ There are 2 stages to the package release process:
 
 1. Create a release PR based off of the `master` branch
 2. Fill out the PR template:
-   - Verify the versioning for the new release in Meson and AppData (i.e. if it's a x.y.patch or x.minor.z bump)
-   - Verify screenshots, AppData, etc.
-   - Fill in/bump the release date in AppData
-   - Verify that the PR has a label called `Release` (should be auto-set by the PR template)
+   - [ ] Verify the versioning for the new release in Meson and AppData (i.e. if it's a x.y.patch or x.minor.z bump)
+   - [ ] Verify screenshots, AppData, etc.
+   - [ ] Fill in/bump the release date in AppData
+   - [ ] Verify that the PR has a label called `Release` (should be auto-set by the PR template)
 3. PR is reviewed, approved, and merged into `master`
 
 ### CI/CD :robot:
@@ -68,9 +87,9 @@ There are 2 stages to the package release process:
 
 ---
 
-# Automation Notes :memo:
+## Automation Notes :memo:
 
-## Triggering a Launchpad build
+### Triggering a Launchpad build
 
 For elementary projects, each repo uses Launchpad recipes to create daily builds from the master git branch and stable builds from the user-defined stable git branch (e.g. `juno`) . So to summarize:
 
