@@ -33,6 +33,8 @@ There are 2 stages to the release process:
 1. Auto-imports the `master` branch from git
 2. Builds it into a package in the daily repo for testing
 
+---
+
 ## Release Time
 
 ### Humans :woman_technologist:
