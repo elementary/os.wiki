@@ -7,11 +7,10 @@ There are 2 stages to the release process:
 ### Humans :woman_technologist:
 
 1. Create a pull request with a new feature or fix
-2. Ensure the AppData contains relevant release notes in the PR
+2. Ensure the AppData contains relevant release notes in the PR, i.e.:
 
-    Example:
     ```xml
-    <release version="1.0.1" date="2019-09-25" urgency="medium">
+    <release version="1.0.1" urgency="medium">
       <description>
         <ul>
           <li>changelog contents</li>
@@ -20,6 +19,9 @@ There are 2 stages to the release process:
       </description>
     </release>
     ```
+  
+    This process makes for less work at release time, plus allows time for the release description to get translated before the release
+
 3. PR is reviewed, approved, and merged
 
 ### CI/CD :robot:
