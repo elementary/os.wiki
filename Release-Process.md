@@ -2,9 +2,9 @@ There are 2 stages to the release process:
 1. [Normal Development](#normal-development)
 2. [Release Time](#release-time)
 
-# Normal Development
+## Normal Development
 
-## Humans :woman_technologist:
+### Humans :woman_technologist:
 
 1. Create a pull request with a new feature or fix
 2. Ensure the AppData contains relevant release notes in the PR
@@ -22,20 +22,20 @@ There are 2 stages to the release process:
     ```
 3. PR is reviewed, approved, and merged
 
-## CI/CD :robot:
+### CI/CD :robot:
 
-### GitHub Action
+#### GitHub Action
 
 1. **TODO:** Updates translation files when there are string changes and pushes it to `master`
 
-### Launchpad
+#### Launchpad
 
 1. Auto-imports the `master` branch from git
 2. Builds it into a package in the daily repo for testing
 
-# Release Time
+## Release Time
 
-## Humans :woman_technologist:
+### Humans :woman_technologist:
 
 1. Create a release PR based off of the `master` branch
 2. Fill out the PR template:
@@ -45,9 +45,9 @@ There are 2 stages to the release process:
    - Verify that the PR has a label called `Release` (should be auto-set by the PR template)
 3. PR is reviewed, approved, and merged into `master`
 
-## CI/CD :robot:
+### CI/CD :robot:
 
-### GitHub Action
+#### GitHub Action
 
 1. Updates the Debian changelog in the `deb-packaging` branch using a sanitized commit log
 2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
@@ -57,7 +57,7 @@ There are 2 stages to the release process:
   - An empty AppData release with a patch version bump
   - **TODO:** a patch version bump in Meson
 
-### Launchpad
+#### Launchpad
 
 1. Auto-imports the defined stable branch from git
 2. Builds it into a package in the stable repo, which is made available to users
