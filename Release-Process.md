@@ -22,41 +22,49 @@ There are 2 stages to the release process:
     ```
 3. PR is reviewed, approved, and merged
 
-## CI :robot:
+## CI/CD :robot:
 
-1. Updates translation files when there are string changes (in-progress, not available yet)
+### GitHub Action
+
+1. **TODO:** Updates translation files when there are string changes and pushes it to `master`
+
+### Launchpad
+
+1. Auto-imports the `master` branch from git
+2. Builds it into a package in the daily repo for testing
 
 # Release Time
 
 ## Humans :woman_technologist:
 
-1. Create a release PR based off of the master branch
+1. Create a release PR based off of the `master` branch
 2. Fill out the PR template:
-   - Verify the versioning for the new release (i.e. if it's a x.y.patch or x.minor.z bump)
+   - Verify the versioning for the new release in Meson and AppData (i.e. if it's a x.y.patch or x.minor.z bump)
    - Verify screenshots, AppData, etc.
-   - Bump the release date in AppData
+   - Fill in/bump the release date in AppData
    - Verify that the PR has a label called `Release` (should be auto-set by the PR template)
-3. PR is reviewed, approved, and merged
+3. PR is reviewed, approved, and merged into `master`
 
-## CI :robot:
+## CI/CD :robot:
 
-1. Updates the Debian changelog in the `deb-packaging` branch
+### GitHub Action
+
+1. Updates the Debian changelog in the `deb-packaging` branch using a sanitized commit log
 2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
 3. Tags the `x.y.z-debian` version on the `deb-packaging` branch
-4. Pushes a next-version commit to master including a patch version bump in Meson and AppData
-5. Merges the `master` branch into the user-defined stable branch (eg. `juno`) to enable stable launchpad builds
+4. Merges the `master` branch into the user-defined stable branch (eg. `juno`) to enable stable Launchpad builds
+5. Pushes a next-version commit to master including:
+  - An empty AppData release with a patch version bump
+  - **TODO:** a patch version bump in Meson
+
+### Launchpad
+
+1. Auto-imports the defined stable branch from git
+2. Builds it into a package in the stable repo, which is made available to users
 
 ---
 
 # Automation Notes :memo:
-
-## Triggering a GitHub Release
-
-```
-https://github.com/danrabbit/release-automation/releases/new?tag=v1.0.1;body=Changelog+contents
-```
-
-(REST API ffr: https://developer.github.com/v3/repos/releases/#create-a-release)
 
 ## Triggering a Launchpad build
 
