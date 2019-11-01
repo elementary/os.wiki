@@ -58,8 +58,8 @@ There are 2 stages to the package release process:
 3. Tags the `x.y.z-debian` version on the `deb-packaging` branch
 4. Merges the `master` branch into the user-defined stable branch (eg. `juno`) to enable stable Launchpad builds
 5. Pushes a next-version commit to master including:
-  - An empty AppData release with a patch version bump
-  - **TODO:** a patch version bump in Meson
+   - An empty AppData release with a patch version bump
+   - **TODO:** a patch version bump in Meson
 
 #### Launchpad
 
