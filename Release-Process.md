@@ -78,9 +78,9 @@ There's a handful of setup on GitHub and Launchpad necessary for this workflow.
 2. Tags the `x.y.z` version on the `master` branch and creates a new GitHub Release
 3. Tags the `x.y.z-debian` version on the `deb-packaging` branch
 4. Merges the `master` branch into the user-defined stable branch (eg. `juno`) to enable stable Launchpad builds
-5. Pushes a next-version commit to master including:
-   - An empty AppData release with a patch version bump
-   - **TODO:** a patch version bump in Meson
+5. **TODO:** Pushes a next-version commit to master including:
+   - an empty AppData release with a patch version bump
+   - a patch version bump in Meson
 
 #### Launchpad
 
