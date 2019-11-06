@@ -10,7 +10,8 @@ There's a handful of setup on GitHub and Launchpad necessary for this workflow.
 
 ### GitHub
 
-- [ ] Add the [Release Action](https://github.com/elementary/actions/tree/master/release) to the repo
+- [ ] Add the [Release action](https://github.com/elementary/actions/tree/master/release) to the repo
+- [ ] Add the [Gettext Template action](https://github.com/elementary/actions/tree/master/gettext-template) to the repo
 - [ ] Add the @elementaryBot `GIT_USER_TOKEN` to the repo's secrets
 - [ ] Add the [PR template](https://github.com/elementary/.github/blob/master/.github/PULL_REQUEST_TEMPLATE/release.md) to the `.github/PULL_REQUEST_TEMPLATE/` folder
 
@@ -49,7 +50,7 @@ There's a handful of setup on GitHub and Launchpad necessary for this workflow.
 
 #### GitHub Action
 
-1. **TODO:** Updates translation files when there are string changes and pushes it to `master`
+1. Updates translation files when there are string changes and pushes it to `master`
 
 #### Launchpad
 
