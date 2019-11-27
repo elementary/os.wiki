@@ -1,13 +1,9 @@
 ## General Checklist :memo:
 
-* Verify the iso works with both hidpi and lodpi displays
-
-* Verify that wifi works on as many device models as possible
-
-* Make sure that both uefi & legacy bios boot properly
-
-* Verify that the iso can be used with secure boot on, as well as with secure boot off
-
-* Verify that the sources list is valid and points to the stable ppa
-
-* Make sure default wallpaper is correct :camera:
+Verify: 
+- [ ] Live session and installer works with both hidpi and lodpi displays
+- [ ] Wi-Fi works on as many device models as possible (Intel Wi-Fi, Broadcom, etc.)
+- [ ] Both uefi & legacy bios boot properly
+- [ ] ISO can be booted and installed with secure boot on and with secure boot off
+- [ ] Sources lists are valid and points to the correct repositories (stable, no daily, AppCenter, patches, bionic in Ubuntu repos)
+- [ ] Default wallpaper is correct :camera:
