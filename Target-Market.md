@@ -26,3 +26,4 @@ Why they're a good fit:
 - Just want a working computer
 - Don't want to spend $$$$ to upgrade perfectly functional hardware
 - Software isn't running as well as it used to
+- Concerned about privacy?
