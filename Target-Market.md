@@ -1,0 +1,28 @@
+Notes and thoughts about the target market of elementary OS.
+
+## Developers
+
+Why they're a good fit:
+
+- Web development is deployed to Linux, so having Linux under-the-hood is convenient
+- However, many developers don't want to learn/mess with "Linux" on their computer
+- Open source nature reflects the best of web development: if your tooling is open source, why not your OS, too?
+- Can contribute back to elementary OS to make it better for everyone
+
+## Family IT
+
+Why they're a good fit:
+
+- More technical and thus comfortable installing an OS
+- Sick of managing Windows crashes, viruses, etc. for family members
+- Want a low-maintenance platform that's also easy for their less-technical family to use
+- Safe, curated selection of apps in AppCenter to keep things running smoothly
+- Non-admin user accounts, Flatpak, and (theoretically) parental controls mean it limits how much users can mess things up
+
+## No-nonsense computer users?
+
+Why they're a good fit:
+
+- Just want a working computer
+- Don't want to spend $$$$ to upgrade perfectly functional hardware
+- Software isn't running as well as it used to
