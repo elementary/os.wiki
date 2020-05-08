@@ -1,1 +1,1 @@
-Welcome to the os wiki!
+Welcome to the OS wiki! See the "Pages" to the right for various resources.
