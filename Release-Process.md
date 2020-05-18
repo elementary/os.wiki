@@ -32,13 +32,21 @@ There's a handful of setup on GitHub and Launchpad necessary for this workflow.
     ```xml
     <release version="1.0.1" urgency="medium">
       <description>
+        <p>Fixes</p>
         <ul>
-          <li>changelog contents</li>
-          <li>More changelog contents</li>
+          <li>Fix crash when opening</li>
+          <li>Ensure text is always readable</li>
+        </ul>
+        <p>Minor updates</p>
+        <ul>
+          <li>Reduced memory usage to improve performance</li>
+          <li>Updated translations</li>
         </ul>
       </description>
     </release>
     ```
+
+    Ideally, include a concise `<p>` tag that describes/categorizes the fixes, and then provide each change in a unordered list. 
   
     This process makes for less work at release time, plus allows time for the release description to get translated before the release
 
