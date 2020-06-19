@@ -4,6 +4,12 @@ The following are recommendations for hardware designed to run elementary OS. Wh
 
 **These recommendations are in flux. We should probably come up with some sort of ranking, i.e. _strong_ recommendation versus _nice-to-have_. This might also not end up being the final location for these, i.e. we could put them at elementary.io/oem. But this is a place to draft them for now.**
 
+## Display Size & Resolution
+
+elementary OS does not support non-integer (fractional) scaling. Thus, it is important that displays use a combined size and resolution that results in a readable and crisp display for users. We consider under 192 DPI to be "loDPI" and above to be "HiDPI," though the exact ideal ranges are more nuanced.
+
+Use [Dippi](https://appcenter.elementary.io/com.github.cassidyjames.dippi) to ensure your display is in an ideal range.
+
 ## Boot Logos
 
 Depending on the boot speed of the device, any of the following may be appropriate:
