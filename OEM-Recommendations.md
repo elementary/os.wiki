@@ -4,6 +4,15 @@ The following are recommendations for hardware designed to run elementary OS. Wh
 
 **These recommendations are in flux. We should probably come up with some sort of ranking, i.e. _strong_ recommendation versus _nice-to-have_. This might also not end up being the final location for these, i.e. we could put them at elementary.io/oem. But this is a place to draft them for now.**
 
+## Boot Logos
+
+Depending on the boot speed of the device, any of the following may be appropriate:
+
+- No boot logo (i.e. black screen). If the pre-OS portion of the boot is a fraction of a second, it might be better to omit an OEM boot logo. Otherwise, it flashes briefly and just adds visual noise.
+- OEM boot logo. If the pre-OS boot logo is shown for a moment, it should be on a black background. This ensures it flows more nicely with the elementary logo on a black background.
+
+Devices should **not** use the elementary logo in a boot splash before the OS; i.e. if a user installs an alternate OS, the elementary logo should not appear on boot.
+
 ## Function & Media Keys
 
 Ideally, function keys on a laptop would cover controls (i.e. "media keys") that show on-screen confirmations:
