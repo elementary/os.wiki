@@ -6,9 +6,11 @@ The following are recommendations for hardware designed to run elementary OS. Wh
 
 ## Display Size & Resolution
 
-elementary OS does not support non-integer (fractional) scaling. Thus, it is important that displays use a combined size and resolution that results in a readable and crisp display for users. We consider under 192 DPI to be "loDPI" and above to be "HiDPI," though the exact ideal ranges are more nuanced.
+elementary OS does not support non-integer (fractional) scaling. Thus, it is important that displays use a combined size and resolution that results in a readable and crisp display for users when using either 1× or 2× scaling. We consider under 192 DPI to be "loDPI" and above to be "HiDPI," though the exact ideal ranges are more nuanced.
 
-Use [Dippi](https://appcenter.elementary.io/com.github.cassidyjames.dippi) to ensure your display is in an ideal range.
+Use [Dippi](https://appcenter.elementary.io/com.github.cassidyjames.dippi) to ensure your display is in an ideal range for either loDPI or HiDPI. We also strongly recommend using the term "HiDPI" if you device display meets the ideal range at 2× scaling.
+
+See [What Is HiDPI?](https://blog.elementary.io/what-is-hidpi/) for more details.
 
 ## Boot Logos
 
