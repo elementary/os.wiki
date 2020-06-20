@@ -32,3 +32,7 @@ Ideally, function keys on a laptop would cover controls (i.e. "media keys") that
 Since elementary OS does not make much use of F1–F12 keys, ideally a keyboard will perform the media key functionality first, and F1–F12 functions when using a "Fn" modifier key. Ideally this is also reflected in the prominence of the design of the keys: icons for media keys should be larger and more prominent, with the F1–F12 designations smaller.
 
 If an "airplane mode" media key exists, it should be togglable in software as well to prevent accidental and seemingly-unrecoverable network outages.
+
+## Suspend/Resume
+
+Ideally, a laptop should automatically resume when opening the lid—not requiring pressing a power button, keyboard key, or trackpad. Barring that, any of those interactions should wake the laptop.
