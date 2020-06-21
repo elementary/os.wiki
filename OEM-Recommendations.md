@@ -33,6 +33,8 @@ Since elementary OS does not make much use of F1–F12 keys, ideally a keyboard 
 
 If an "airplane mode" media key exists, it should be togglable in software as well to prevent accidental and seemingly-unrecoverable network outages.
 
-## Suspend/Resume
+## Power, Suspend/Resume
 
-Ideally, a laptop should automatically resume when opening the lid—not requiring pressing a power button, keyboard key, or trackpad. Barring that, any of those interactions should wake the laptop.
+If possible, a laptop should automatically turn on when the lid is opened—Chromebooks do this, and it reduces the time from getting out the laptop and getting to work. If a power button is used to turn on a device, it should be instantaneous (i.e. not requiring the user to hold it for a second).
+
+Ideally, a laptop should also automatically resume when opening the lid—not requiring pressing a power button, keyboard key, or trackpad. Barring that, any of those interactions should wake the laptop.
