@@ -38,3 +38,11 @@ If an "airplane mode" media key exists, it should be togglable in software as we
 If possible, a laptop should automatically turn on when the lid is opened—Chromebooks do this, and it reduces the time from getting out the laptop and getting to work. If a power button is used to turn on a device, it should be instantaneous (i.e. not requiring the user to hold it for a second).
 
 Ideally, a laptop should also automatically resume when opening the lid—not requiring pressing a power button, keyboard key, or trackpad. Barring that, any of those interactions should wake the laptop.
+
+## Trackpad
+
+A smooth, large, button-less multitouch trackpad works best with elementary OS. The trackpad should support two-finger multi-touch for scrolling and in-app gestures, and three-finger multi-touch for future gestures in the OS.
+
+## USB-C
+
+Ideally, a laptop would include at least one USB Type-C port, allowing charging via the port with the included charger. It should be made clear if the port is just USB-C or Thunderbolt—Thunderbolt is preferred due to its versatility.
