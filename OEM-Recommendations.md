@@ -46,3 +46,7 @@ A smooth, large, button-less multitouch trackpad works best with elementary OS. 
 ## USB-C
 
 Ideally, a laptop would include at least one USB Type-C port, allowing charging via the port with the included charger. It should be made clear if the port is just USB-C or Thunderbolt—Thunderbolt is preferred due to its versatility.
+
+## Stickers
+
+Ideally, no stickers (e.g. `Intel Core i7 8th Gen` or `Sound Blaster` stickers) would be placed on user-facing sides of the computer. They devalue the look and fight the minimalist aesthetic of elementary OS.
