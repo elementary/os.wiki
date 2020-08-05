@@ -41,3 +41,24 @@ These steps should be performed on the PINEBOOK Pro itself, running an OS from t
     * `xzcat <path to .img.xz file> | sudo dd of=<device path> bs=4M status=progress` (ensure you replace the bracket sections with the correct path to the image and the correct device path as discovered in step 2 respectively)
 4. Once the command completes, reboot the PINEBOOK Pro with the SD card removed to test the image. The first boot will take a little longer as it automatically resizes itself to fill the free space left on the eMMC card.
 
+## Known limitations
+
+### Kernel and bootloader upgrades
+
+The kernels and bootloader (u-boot) in the elementary OS images for PINEBOOK Pro are not compiled and released by Ubuntu as they would be in a standard installation of elementary OS. They're also built into the image at build-time rather than installed as an upgradable .deb package.
+
+This means:
+* The specific kernel (and its patches) has not been validated/tested for stability by Canonical
+* You **will not** receive updates to the kernel or bootloader through `apt` updates or any other means. This means any current or future known security vulnerabilities in either of these components will not be patched.
+
+### Current known PINEBOOK Pro specific issues
+
+* The webcam does not work with the pre-installed camera app. It works with other applications however, so this is an app issue, rather than a driver issue.
+* The speakers do not turn off when headphones are plugged in and sound plays out of both.
+* Night light does not work.
+* There is no splash screen on boot up. You just see a blinking cursor.
+
+### elementary OS 6.0 known issues
+
+Due to the fact the PINEBOOK Pro images are based on the upcoming release of elementary OS 6.0. The same known issues will apply. See here for a current (but not complete) list:
+https://builds.elementary.io/
