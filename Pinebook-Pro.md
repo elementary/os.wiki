@@ -1,17 +1,19 @@
+# :warning: Disclaimer :warning:
+
+**elementary OS images for Pinebook Pro are considered highly experimental.** We have not committed to providing stable releases of these images at this time or in the future; for now, they will remain experimental and only officially offered via [Early Access builds](https://builds.elementary.io). Please read the [known limitations](#Known-limitations) for these images for more information.
+
+---
+
 The experimental elementary OS images for the Pinebook Pro support running from the SD Card or the internal eMMC. Some users have reported success running it from an NVMe drive too, but this hasn't been tested/verified by the elementary team, so no instructions are provided for this.
 
 **N.B: It is highly recommended to flash your image to an SD card and test it before flashing to the eMMC.** There is no testing that occurs on these images before they are uploaded, so they may be completely broken.
-
-## DISCLAIMER
-
-**elementary OS images for Pinebook Pro are considered highly experimental.** We have not committed to providing stable releases of these images at this time or in the future; for now, they will remain experimental and only officially offered via [Early Access builds](https://builds.elementary.io). Please read the [known limitations](#Known-limitations) for these images for more information.
 
 ## Downloading and verifying the image
 
 1. Download one of the .img.xz files and the corresponding md5 or sha256 checksum file.
 2. Using a terminal in the same directory as the files, verify the downloaded image with one of the following commands depending on which checksum file you downloaded:
+    * `sha256sum -c <sha256.txt filename>` (recommended)
     * `md5sum -c <md5.txt filename>`
-    * `sha256sum -c <sha256.txt filename>`
 3. This should result in some output like `elementaryos-6.0-daily-pinebookpro-20200801.img.xz: OK`. If the verification fails, **do not continue** and instead re-download the .img.xz file and try the verification step again.
 
 ## Installing on SD Card
