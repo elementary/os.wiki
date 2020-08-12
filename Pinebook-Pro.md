@@ -2,6 +2,10 @@ The experimental elementary OS images for the Pinebook Pro support running from 
 
 **N.B: It is highly recommended to flash your image to an SD card and test it before flashing to the eMMC.** There is no testing that occurs on these images before they are uploaded, so they may be completely broken.
 
+## DISCLAIMER
+
+**elementary OS images for Pinebook Pro are considered highly experimental.** We have not committed to providing stable releases of these images at this time or in the future; for now, they will remain experimental and only officially offered via [Early Access builds](https://builds.elementary.io). Please read the [known limitations](#Known-limitations) for these images for more information.
+
 ## Downloading and verifying the image
 
 1. Download one of the .img.xz files and the corresponding md5 or sha256 checksum file.
