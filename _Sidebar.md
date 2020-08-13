@@ -1,0 +1,3 @@
+- [Pinebook Pro](./Pinebook-Pro)
+  - [Download & Verify](./Pinebook-Pro:-Download-&-Verify)
+  - [Install](./Pinebook-Pro:-Install)
