@@ -4,10 +4,7 @@
 
 ---
 
-## Table of Contents
-
-- [Download & Verify](./Pinebook-Pro:-Download-&-Verify)
-- [Install](./Pinebook-Pro:-Install)
+See the wiki sidebar for sub-pages for downloading, installing, etc.
 
 ## Known limitations
 
