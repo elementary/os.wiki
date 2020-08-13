@@ -1,3 +1,7 @@
+- [Release Process](./Release-Process) (i.e. for apps)
+- [Launchpad PPAs](./Launchpad-PPAs)
 - [Pinebook Pro](./Pinebook-Pro)
   - [Download & Verify](./Pinebook-Pro:-Download-&-Verify)
   - [Install](./Pinebook-Pro:-Install)
+- [OEMs](./OEM-Recommendations)
+- [Dark Style Preference](./Dark-Style-Preference)
