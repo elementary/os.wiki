@@ -6,7 +6,7 @@ These experimental images for the Pinebook Pro support running from the microSD 
 
 These steps can be performed on any computer with the image file downloaded and verified; even the Pinebook Pro itself if it has a working operating system running from the eMMC.
 
-## Choosing a microSD Card
+## Choose a microSD Card
 
 Performance can vary greatly depending on the speed and quality of the microSD card used. We recommend the following:
 
@@ -21,7 +21,7 @@ Performance can vary greatly depending on the speed and quality of the microSD c
 
 - A reputable/known brand. Since this is your main drive, it will be constantly read and written to. Cheap no-name microSD cards can be tempting, but are much more likely to fail than a known brand.
 
-## Installing to microSD Card
+## Install to microSD Card
 
 **Note: These steps will overwrite the whole microSD card.** Choose a card that is either blank or without important data.
 
