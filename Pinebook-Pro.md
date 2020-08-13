@@ -4,6 +4,11 @@
 
 ---
 
+## Table of Contents
+
+- [Download & Verify](./Pinebook-Pro:-Download-&-Verify)
+- [Install](./Pinebook-Pro:-Install)
+
 ## Known limitations
 
 ### Kernel and bootloader upgrades
