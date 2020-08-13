@@ -25,3 +25,12 @@ Both `ondemand` and `schedutil` scale the frequency of the processor cores in re
 We've opted to increase the minimum frequencies of both the CPU and GPU to reduce some of this sluggishness. This has the downside of reducing the battery life slightly. But given the already excellent battery life, we felt it was a reasonable trade-off.
 
 If you wish to disable these frequency tweaks and have longer battery life but worse performance instead, you can comment out the lines in `/etc/tmpfiles.d/cpufreq.conf` and reboot.
+
+### Keyboard and Trackpad Tweaks
+We've applied 3 independent config tweaks to get the keyboard and trackpad functioning better under elementary OS. 
+
+The first is some UDev config originated from Manjaro to correctly map the sleep and brightness keys on the keyboard (`Fn+ESC`, `Fn+F1`, `Fn+F2`). Some similar config tweaks could be used to essential invert the Fn key (i.e. pressing the F1 key would turn the brightness down and Fn+F1 would function as F1). As this is not the intended layout of the keyboard, we likely won't apply this config by default, but we'll update this page with details of how to do so when ready.
+
+The 2nd tweak is some libinput config at `/etc/libinput/local-overrides.quirks`. This file tells libinput that the Pinebook keyboard is "internal", as it automatically assumes USB keyboards (the Pinebook Pro keyboard is on the USB bus) are external unless it is told otherwise. This has the effect of allowing libinput to "pair" the keyboard with the trackpad, meaning that when the "disable while typing" setting is enabled for the trackpad, it functions correctly. External keyboards do not disable the trackpad.
+
+The final tweak at the bottom of `/etc/udev/hwdb.d/10-usb-kbd.hwdb` disables a device that the keyboard firmware reports as a "keyboard mouse". We assume that the keyboard firmware has some provision for a Trackpoint style mouse that doesn't physically exist on the keyboard, but the firmware still reports it. Having this device enabled resulted in the trackpad being disabled if you enabled the "disable when external mouse connected" option. The phantom "keyboard mouse" device was again assumed to be external, meaning `libinput` assumed you had an additional external mouse connected and that you didn't want the trackpad anymore.
