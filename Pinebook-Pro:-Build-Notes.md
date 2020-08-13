@@ -12,3 +12,12 @@ elementary normally relies heavily on the fantastic work done by Canonical in te
 
 ### Performance
 
+Unfortunately, despite elementary being a relatively light distribution, performance still isn't as good as you would hope given the capability of the hardware. This is down to GTK3 largely not using GPU acceleration, especially when running on Xorg. There are a number of tweaks we've applied to improve the experience somewhat, though there won't be any big leaps in performance until we can move the stack to Wayland and to a greater extent GTK4.
+
+The first tweak we applied was disabling the `ondemand` CPU governor which is forced on by default as a systemd unit on Ubuntu. This allows the kernel to use the `schedutil` governor which has been enabled and set as the default in our kernel config. The `schedutil` governor is a much newer governor with an awareness of the different performance/power utilisation levels of the big.LITTLE cores in the ARM CPU. Switching to this gave an immediate noticeable gain in performance.
+
+Both `ondemand` and `schedutil` scale the frequency of the processor cores in response to load. However, if they aren't doing this efficiently or if the CPU has delays or slowdowns while it's switching frequency, you notice a bit of latency while the frequency picks up, then things feel a bit more speedy for a few seconds and then they slow down again.
+
+We've opted to increase the minimum frequencies of both the CPU and GPU to reduce some of this sluggishness. This has the downside of reducing the battery life slightly. But given the already excellent battery life, we felt it was a reasonable trade-off.
+
+If you wish to disable these frequency tweaks and have longer battery life but worse performance instead, you can comment out the lines in `/etc/tmpfiles.d/cpufreq.conf` and reboot.
