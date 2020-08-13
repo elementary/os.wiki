@@ -36,3 +36,13 @@ The 2nd tweak is some libinput config at `/etc/libinput/local-overrides.quirks`.
 The final tweak at the bottom of `/etc/udev/hwdb.d/10-usb-kbd.hwdb` disables a device that the keyboard firmware reports as a "keyboard mouse". We assume that the keyboard firmware has some provision for a Trackpoint style mouse that doesn't physically exist on the keyboard, but the firmware still reports it. Having this device enabled resulted in the trackpad being disabled if you enabled the "disable when external mouse connected" option. The phantom "keyboard mouse" device was again assumed to be external, meaning `libinput` assumed you had an additional external mouse connected and that you didn't want the trackpad anymore.
 
 It's possible that some/all of these tweaks are not necessary/useful on distributions that use the synaptics driver instead of `libinput` for the trackpad, but elementary OS uses `libinput` by default.
+
+### Power Management
+
+The biggest and most time consuming issue we came across while porting elementary OS to the Pinebook Pro was a sporadic issue with shutdown not powering off the device. Sometimes the power light would go off, but the device was still secretly on, draining battery and you had to hard reset by holding the power button and then powering on again. Other times the power light would flash red (indicating a kernel panic), and on occasion, it would shut down properly/normally.
+
+Using a UART cable for debugging resulted in some kernel warnings about the i2c code for handling the shutdown call to the PMIC (Power Management Integrated Circuit) not being "atomic". This turned out to be an important hint, but it is a relatively normal message that you'll also see on other distributions using a similar kernel.
+
+After much digging, it turned out that something in our stack pulls in a package called `irqbalance` by default. This distributes the hardware interrupts among the CPU cores to try and get better performance. The fact that the i2c code in the rockchip driver is not atomic means that it relies on interrupts to function.
+
+During shutdown, the kernel disables interrupts on all but the first CPU core. The fact that `irqbalance` has potentially told a different core to handle the interrupts for the PMIC is the problem here. It also explains the random/sporadic behaviour. Removing the package was enough to fix the issue as the kernel has its own interrupt distribution code and is smart enough to ensure the interrupts are handled on the first core during shutdown.
