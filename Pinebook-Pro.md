@@ -60,7 +60,6 @@ This means:
 * The webcam does not work with the pre-installed camera app. It works with other applications however, so this is an app issue, rather than a driver issue.
 * The speakers do not turn off when headphones are plugged in and sound plays out of both.
 * Night light does not work.
-* There is no splash screen on boot up. You just see a blinking cursor.
 
 ### elementary OS 6.0 known issues
 
