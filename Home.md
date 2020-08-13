@@ -9,6 +9,7 @@
 
 - [Download & Verify](./Pinebook-Pro:-Download-&-Verify)
 - [Install](./Pinebook-Pro:-Install)
+- [Build Notes](./Pinebook-Pro:-Build-Notes)
 
 # Other
 
