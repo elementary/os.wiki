@@ -1,0 +1,1 @@
+This page details things that are different/notable about the way in which elementary OS has been tweaked to run on the Pinebook Pro.
