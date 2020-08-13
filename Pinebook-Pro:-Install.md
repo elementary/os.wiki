@@ -2,9 +2,26 @@ These experimental images for the Pinebook Pro support running from the microSD 
 
 **Note: It is highly recommended to flash your image to a microSD card and test it before flashing to the eMMC.** There is no testing that occurs on these images before they are uploaded, so they may be completely broken.
 
-# Install to microSD Card
+# microSD Card
 
 These steps can be performed on any computer with the image file downloaded and verified; even the Pinebook Pro itself if it has a working operating system running from the eMMC.
+
+## Choosing a microSD Card
+
+Performance can vary greatly depending on the speed and quality of the microSD card used. We recommend the following:
+
+- At least **16 GB**. This will be your main "hard drive" that stores the OS, apps, and all of your files. Bigger is generally better.
+
+- Highest speed possible, but **at least 10 MB/s**. Due to differing ways this is listed, look for any of the following:
+
+  - **10 MB/s** or faster
+  - **Class 10** or higher
+  - **UHS 1** or higher
+  - **V10** or higher
+
+- A reputable/known brand. Since this is your main drive, it will be constantly read and written to. Cheap no-name microSD cards can be tempting, but are much more likely to fail than a known brand.
+
+## Installing to microSD Card
 
 **Note: These steps will overwrite the whole microSD card.** Choose a card that is either blank or without important data.
 
