@@ -1,6 +1,6 @@
 # Download
 
-Pinebook Pro images are only officially available as [Early Access Builds](https://builds.elementary.io). Once you have access, download one of the listed Pinebook Pro `.img.xz` files and its corresponding SHA256 checksum file.
+Pinebook Pro images of elementary OS are only officially available as [Early Access Builds](https://builds.elementary.io). Once you have access, download one of the listed Pinebook Pro `.img.xz` files and its corresponding SHA256 checksum file.
 
 # Verify
 
