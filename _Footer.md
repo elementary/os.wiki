@@ -1,1 +1,1 @@
-See the wiki sidebar (below on mobile) for sections, sub-pages, etc.
+See the wiki sidebar (below on mobile) for other sections, sub-pages, etc.
