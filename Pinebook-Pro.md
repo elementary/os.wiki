@@ -1,10 +1,10 @@
 # :warning: Disclaimer :warning:
 
-**elementary OS images for Pinebook Pro are considered highly experimental.** We have not committed to providing stable releases of these images at this time or in the future; for now, they will remain experimental and only officially offered via [Early Access builds](https://builds.elementary.io). Please read the [known limitations](#Known-limitations) for these images for more information.
+**elementary OS images for Pinebook Pro are considered highly experimental.** We have not committed to providing stable releases of these images at this time or in the future; for now, they will remain experimental and only officially offered via [Early Access builds](https://builds.elementary.io). Please read the known limitations below for these images for more information.
 
 ---
 
-See the wiki sidebar for sub-pages for downloading, installing, etc.
+See the wiki sidebar (below on mobile) for instructions for downloading, installing, etc.
 
 ## Known limitations
 
