@@ -1,2 +1,1 @@
-See the sidebar (below on mobile) for specific sections and sub-pages.
-
+Welcome to the wiki for elementary OS. This wiki is mostly related to building OS images, release processes, etc. for the operating system itself. Specific apps or other elementary projects may have their own wikis as well.
