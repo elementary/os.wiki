@@ -45,7 +45,7 @@ A smooth, large, button-less multitouch trackpad works best with elementary OS. 
 
 ## USB-C
 
-Ideally, a laptop would include at least one USB Type-C port, allowing charging via the port with the included charger. It should be made clear if the port is just USB-C or Thunderbolt—Thunderbolt is preferred due to its versatility.
+Ideally, a laptop would include at least one USB Type-C port, allowing charging via the port with the included charger. It should be made clear if the port is just USB-C or Thunderbolt—Thunderbolt is preferred due to its versatility, but DisplayPort Alternate Mode is the next best option so users can at least use it to connect displays.
 
 ## Stickers
 
