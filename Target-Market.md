@@ -9,6 +9,14 @@ Why they're a good fit:
 - Open source nature reflects the best of web development: if your tooling is open source, why not your OS, too?
 - Can contribute back to elementary OS to make it better for everyone
 
+Potential marketing copy:
+
+>## Developer-friendly
+>
+>You don't have to know or care about Linux to use elementary OS—but if you're building or deploying to Linux already, it's super convenient to have it under-the-hood. Get all of the underlying goodness of Linux without the traditional pitfalls; the Terminal is there if you want it, but you never need to open it to get things done.
+>
+>Modern developer tooling is open source, why not your OS, too? Contribute directly back to elementary OS to make it better for yourself and everyone.
+
 ## Family IT
 
 Why they're a good fit:
@@ -18,6 +26,12 @@ Why they're a good fit:
 - Want a low-maintenance platform that's also easy for their less-technical family to use
 - Safe, curated selection of apps in AppCenter to keep things running smoothly
 - Non-admin user accounts, Flatpak, and (theoretically) parental controls mean it limits how much users can mess things up
+
+Potential marketing copy:
+
+>## Forget about IT
+>
+>Focus on what matters instead of worrying about crashes, malware, and updates interrupting your day. Whether you're a professional developer just wanting to get to work or someone who has never used a computer before—or somewhere in between, elementary OS is low maintenance to stay out of your way.
 
 ## No-nonsense computer users?
 
