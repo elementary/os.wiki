@@ -13,7 +13,7 @@ Potential marketing copy:
 
 >## Developer-friendly
 >
->You don't have to know or care about Linux to use elementary OS—but if you're building or deploying there already, it's super convenient to have under-the-hood. Get all of the underlying goodness of Linux without the pitfalls; Terminal is there if you want it, but you never need to open it to get things done.
+>You don't have to know or care about Linux to use elementary OS—but if you're deploying there already, it's convenient to have under-the-hood. Get all of the underlying goodness of Linux without the pitfalls; Terminal is there if you want it, but you never need to open it to get things done.
 >
 >Modern developer tooling is open source, why not your OS, too? Contribute directly back to elementary OS to make it better for yourself—and everyone.
 
