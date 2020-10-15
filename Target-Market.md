@@ -32,6 +32,8 @@ Potential marketing copy:
 >## Forget about IT
 >
 >Focus on what matters instead of worrying about crashes, malware, and updates interrupting your day. Whether you're a professional developer just wanting to get to work or someone who has never used a computer before—or somewhere in between, elementary OS is low maintenance to stay out of your way.
+>
+>Keep things running smoothly with a wide selection of safe, curated apps from AppCenter—and Use Screen Time & Limits to set the right boundaries for yourself or other users.
 
 ## No-nonsense computer users?
 
