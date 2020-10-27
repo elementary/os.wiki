@@ -50,3 +50,11 @@ Ideally, a laptop would include at least one USB Type-C port, allowing charging 
 ## Stickers
 
 Ideally, no stickers (e.g. `Intel Core i7 8th Gen` or `Sound Blaster` stickers) would be placed on user-facing sides of the computer. They devalue the look and fight the minimalist aesthetic of elementary OS.
+
+## DMI Information
+
+It can be beneficial to ensure DMI information is provided accurately and consistently. In general, elementary OS may make use of the following DMI information:
+
+  - **`sys_vendor`** for the vendor, e.g. `Star Labs`, `Slimbook`, `System76`, etc.
+  - **`product_name`** for the series/model, e.g. `LapTop Mk IV`, `Pro X`, `Meerkat`, etc.
+  - **`product_version`**, for a specific model number, e.g. `labtop4`, `prox14`, `meer1`, etc.
