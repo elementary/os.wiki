@@ -11,8 +11,12 @@
 - [Install](./Pinebook-Pro:-Install)
 - [Build Notes](./Pinebook-Pro:-Build-Notes)
 
+# OEM Info
+
+- [OEM Recommendations](./OEM-Recommendations)
+- [OEM Partner Approval](./OEM-Partner-Approval)
+
 # Other
 
 - [Target Market](./Target-Market)
-- [OEM Recommendations](./OEM-Recommendations)
 - [Dark Style Preference](./Dark-Style-Preference)
