@@ -12,7 +12,7 @@ OEMs must follow the [elementary Brand and Trademark usage](https://elementary.i
 
 elementary branding and trademarks should be used only in very specific circumstances when it comes to hardware: 
 
-- **Never on the hardware itself** unless the hardware was explicitly designed by elementary, or is being marketed by elementary as a first-party elementary device. Consumers expect the hardware's branding to represent who makes, sells, and supports the hardware—the elementary branding should not be used unless that is elementary.
+- **Never on the hardware itself** unless the hardware was explicitly designed by elementary, or is being marketed by elementary as a first-party elementary device. Consumers expect the hardware's branding to represent who makes, sells, and supports the hardware—the elementary branding should not be used unless that is elementary. Instead, we recommend the OEM's own logo be used where a consumer might expect a brand mark on the hardware, i.e. on the back of a laptop display or the front or top of a desktop computer. Alternatively, no/minimal branding may be used to keep the hardware clean, allowing the hardware's design itself plus the software to take the spotlight.
 
 - **Never as the “Super” key**; instead, we recommend the [⌘ Looped Square symbol](https://blog.elementary.io/why-the-looped-square-symbol/) or the word “Super” be used.
 
