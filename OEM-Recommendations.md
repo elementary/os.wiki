@@ -10,7 +10,7 @@ OEMs must follow the [elementary Brand and Trademark usage](https://elementary.i
 
 - **Never on the hardware itself** unless the hardware was explicitly designed by elementary, or is being marketed by elementary as a first-party elementary device. Consumers expect the hardware's branding to represent who makes, sells, and supports the hardware—the elementary branding should not be used unless that is elementary.
 
-- **Never as the “Super” key**; instead, we recommend the [Looped Square symbol](https://blog.elementary.io/why-the-looped-square-symbol/) or the word “Super” be used.
+- **Never as the “Super” key**; instead, we recommend the [⌘ Looped Square symbol](https://blog.elementary.io/why-the-looped-square-symbol/) or the word “Super” be used.
 
 - **Only to refer to the software** i.e. in any marketing materials, on any packaging, or on any product listings. It is important to distinguish that a product is not designed by elementary, but comes with or may have been designed to run elementary OS.
 
