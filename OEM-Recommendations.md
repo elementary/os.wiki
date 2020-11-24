@@ -4,6 +4,19 @@ The following are recommendations for hardware designed to run elementary OS. Wh
 
 **These recommendations are in flux. We should probably come up with some sort of ranking, i.e. _strong_ recommendation versus _nice-to-have_. This might also not end up being the final location for these, i.e. we could put them at elementary.io/oem. But this is a place to draft them for now.**
 
+## Branding
+
+OEMs must follow the [elementary Brand and Trademark usage](https://elementary.io/brand); review that first. In addition, elementary branding and trademarks should be used only in very specific circumstances when it comes to hardware: 
+
+- **Never on the hardware itself** unless the hardware was explicitly designed by elementary, or is being marketed by elementary as a first-party elementary device. Consumers expect the hardware's branding to represent who makes, sells, and supports the hardware—the elementary branding should not be used unless that is elementary.
+
+- **Never as the “Super” key**; instead, we recommend the [Looped Square symbol](https://blog.elementary.io/why-the-looped-square-symbol/) or the word “Super” be used.
+
+- **Only to refer to the software** i.e. in any marketing materials, on any packaging, or on any product listings. It is important to distinguish that a product is not designed by elementary, but comes with or may have been designed to run elementary OS.
+
+- **Never as part of the product name**, i.e. a product should not be listed as “elementaryBook” or similar combinations of elementary brand names. For product listings, “with elementary OS” may be used at the end of a product name for differentiation, i.e. “Brandname Laptop with elementary OS.”
+
+
 ## Display Size & Resolution
 
 elementary OS does not support non-integer (fractional) scaling. Thus, it is important that displays use a combined size and resolution that results in a readable and crisp display for users when using either 1× or 2× scaling. We consider under 192 DPI to be "loDPI" and above to be "HiDPI," though the exact ideal ranges are more nuanced.
