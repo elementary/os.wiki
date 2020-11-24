@@ -6,7 +6,11 @@ The following are recommendations for hardware designed to run elementary OS. Wh
 
 ## Branding
 
-OEMs must follow the [elementary Brand and Trademark usage](https://elementary.io/brand); review that first. In addition, elementary branding and trademarks should be used only in very specific circumstances when it comes to hardware: 
+OEMs must follow the [elementary Brand and Trademark usage](https://elementary.io/brand); please review them and ensure they are followed with all hardware, marketing materials, website copy, social media posts, etc. in relation to elementary OS. 
+
+### On Hardware 
+
+elementary branding and trademarks should be used only in very specific circumstances when it comes to hardware: 
 
 - **Never on the hardware itself** unless the hardware was explicitly designed by elementary, or is being marketed by elementary as a first-party elementary device. Consumers expect the hardware's branding to represent who makes, sells, and supports the hardware—the elementary branding should not be used unless that is elementary.
 
@@ -16,6 +20,16 @@ OEMs must follow the [elementary Brand and Trademark usage](https://elementary.i
 
 - **Never as part of the product name**, i.e. a product should not be listed as “elementaryBook” or similar combinations of elementary brand names. For product listings, “with elementary OS” may be used at the end of a product name for differentiation, i.e. “Brandname Laptop with elementary OS.”
 
+### OEM Boot Logo
+
+Depending on the boot speed of the device, any of the following may be appropriate:
+
+- No boot logo (i.e. black screen). If the pre-OS portion of the boot is a fraction of a second, it might be better to omit an OEM boot logo. Otherwise, it flashes briefly and just adds visual noise.
+- OEM boot logo. If the pre-OS boot logo is shown for a moment, it should be on a black background. This ensures it flows more nicely with the elementary logo on a black background.
+
+If an OEM boot logo is provided, we recommend following the [Microsoft guidelines for size and positioning](https://docs.microsoft.com/en-us/windows-hardware/drivers/bringup/boot-screen-components) to ensure a seamless transition between power-on and loading the operating system. Namely, the logo should be high resolution, have a solid black background, and have its center at 38.2% from the screen's top (golden ratio).
+
+Devices should **not** use the elementary logo in a boot splash before the OS; i.e. if a user installs an alternate OS, the elementary logo should not appear on boot.
 
 ## Display Size & Resolution
 
@@ -24,15 +38,6 @@ elementary OS does not support non-integer (fractional) scaling. Thus, it is imp
 Use [Dippi](https://appcenter.elementary.io/com.github.cassidyjames.dippi) to ensure your display is in an ideal range for either loDPI or HiDPI. We also strongly recommend using the term "HiDPI" if you device display meets the ideal range at 2× scaling.
 
 See [What Is HiDPI?](https://blog.elementary.io/what-is-hidpi/) for more details.
-
-## Boot Logos
-
-Depending on the boot speed of the device, any of the following may be appropriate:
-
-- No boot logo (i.e. black screen). If the pre-OS portion of the boot is a fraction of a second, it might be better to omit an OEM boot logo. Otherwise, it flashes briefly and just adds visual noise.
-- OEM boot logo. If the pre-OS boot logo is shown for a moment, it should be on a black background. This ensures it flows more nicely with the elementary logo on a black background.
-
-Devices should **not** use the elementary logo in a boot splash before the OS; i.e. if a user installs an alternate OS, the elementary logo should not appear on boot.
 
 ## Function & Media Keys
 
