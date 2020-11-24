@@ -16,7 +16,7 @@ elementary branding and trademarks should be used only in very specific circumst
 
 - **Never as the “Super” key**; instead, we recommend the [⌘ Looped Square symbol](https://blog.elementary.io/why-the-looped-square-symbol/) or the word “Super” be used.
 
-- **Only to refer to the software** i.e. in any marketing materials, on any packaging, or on any product listings. It is important to distinguish that a product is not designed by elementary, but comes with or may have been designed to run elementary OS.
+- **Only to refer to the software** i.e. in any marketing materials, on any packaging, or on any product listings. It is important to distinguish that a product is not designed by elementary, but _comes with_ or may have been _designed to run_ elementary OS.
 
 - **Never as part of the product name**, i.e. a product should not be listed as “elementaryBook” or similar combinations of elementary brand names. For product listings, “with elementary OS” may be used at the end of a product name for differentiation, i.e. “Brandname Laptop with elementary OS.”
 
