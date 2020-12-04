@@ -11,6 +11,11 @@
 - [Install](./Pinebook-Pro:-Install)
 - [Build Notes](./Pinebook-Pro:-Build-Notes)
 
+# [Raspberry Pi 4](./Raspberry-Pi)
+
+- [Download & Verify](./Raspberry-Pi:-Download-&-Verify)
+- [Install](./Raspberry-Pi:-Install)
+
 # OEM Info
 
 - [OEM Recommendations](./OEM-Recommendations)
