@@ -6,7 +6,7 @@ Different parts of elementary OS have different support processes:
 
 - **elementary** delivers bug fixes, new features, updates to the desktop experience, and app updates at least until the next OS version is in development; typically around 1–2 years. Severe bug fixes and security updates may be released even longer.
 
-- **Point-release upgrades** happen automatically alongside regular operating system updates; for example, elementary OS 5 was automatically upgraded to elementary OS 5.1, bringing major new features, app updates, and more.
+- **Point-release upgrades** happen alongside regular operating system updates; for example, elementary OS 5 was upgraded to elementary OS 5.1, bringing major new features, app updates, and more.
 
 - **Third-party AppCenter app developers** set their own release schedules and can support their apps on each elementary OS release in perpetuity. In reality, app developers typically support and develop for at least the latest released version of elementary OS.
 
