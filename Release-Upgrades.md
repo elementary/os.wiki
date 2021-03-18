@@ -27,11 +27,29 @@ While point-release upgrades (like elementary OS 5 to 5.1) happen alongside regu
 
 First, back up your existing elementary OS install; installing a new version of elementary OS involves erasing the existing data, so **you must back your data up to an external storage device** to ensure it is not erased. For example, an external hard drive, large USB flash drive, or network drive are acceptable external storage devices.
 
-- Home folder data (Documents, Music, Pictures, Videos, Downloads)
-- AppCenter purchases
-- App data
-
 >**Note:** third-party release upgrade tools or instructions may exist, but a fresh install is currently the only officially-supported way to upgrade. Always back your data up before performing any major software upgrade, regardless of the method used.
+
+### Housekeeping
+
+Before backing up, it may save you time in the long run to **uninstall any apps or delete any files you know you're not going to want** to keep. Doing this first ensures you're only copying the data you actually want to keep around; for example, apps you downloaded once just to try our or old files in your Downloads folder might not be worth copying.
+
+<!-- While we're not copying apps directly, uninstalling unused apps can still reduce the amount of .hidden files and total data to backup—so it's worth doing at the beginning. -->
+
+In the Applications menu, secondary-click any app you want to uninstall and choose "Uninstall" from the menu. Alternatively, open AppCenter and uninstall the app from its listing.
+
+In the Files app, move any files or folders you don't want to keep to the Trash using the context menu or by selecting the file and pressing the <kbd>Delete</kbd> key.
+
+### Home folder 
+
+Your Home folder contains your Documents, Music, Pictures, Videos, and Downloads folders, along with any folders and files created by apps for your elementary OS user account. **Copy these folders to an external storage device**, e.g. using the Files app.
+
+Your Home folder also contains hidden folders and files created by the operating system or apps, often containing configuration data. You may want to back this data up for reference, but we do not recommend restoring it to start, as the configuration files here may conflict with new configuration files made in the new version of elementary OS. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
+
+<!-- Can/should we give more nuanced instructions for .hidden files? -->
+
+### AppCenter purchases
+
+While AppCenter apps are pay-what-you-can, the record of apps you've already paid for can be [backed up and restored](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Copy the resulting file to your external storage device.
 
 ## TODO
 
