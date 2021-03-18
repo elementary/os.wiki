@@ -21,9 +21,18 @@ Different parts of elementary OS have different support processes:
 
 # Performing a Release Upgrade
 
-While point-release upgrades (like elementary OS 5 to 5.1) happen alongside regular updates, elementary OS does not currently offer an automated way to upgrade between versions (like OS 5 to 6); however, it is straightforward to manually install the latest version while retaining your personal data.
+While point-release upgrades (like elementary OS 5 to 5.1) happen alongside regular updates, elementary OS does not currently offer an automated way to upgrade between major versions (like OS 5 to 6); however, it is straightforward to manually install the latest version while retaining your personal data.
 
-- Back up
+## Back up
+
+First, back up your existing elementary OS install; installing a new version of elementary OS involves erasing the existing data, so **you must back your data up to an external storage device** to ensure it is not erased. For example, an external hard drive, large USB flash drive, or network drive are acceptable external storage devices.
+
+- Home folder data (Documents, Music, Pictures, Videos, Downloads)
+- AppCenter purchases
+- App data
+
+## TODO
+
 - Download and flash the latest elementary OS
 - Ensure hardware compatibility with "Demo Mode"
 - Install
