@@ -31,6 +31,8 @@ First, back up your existing elementary OS install; installing a new version of 
 - AppCenter purchases
 - App data
 
+>**Note:** third-party release upgrade tools or instructions may exist, but a fresh install is currently the only officially-supported way to upgrade. Always back your data up before performing any major software upgrade, regardless of the method used.
+
 ## TODO
 
 - Download and flash the latest elementary OS
