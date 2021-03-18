@@ -1,4 +1,8 @@
-# Release documentation
+# User documentation
+
+- [Release Upgrades](./Release-Upgrades)
+
+# Developer documentation
 
 - [Building ISO Images](./Building-ISO-Images)
 - [Testing ISO Images](./Testing-ISO-Images)
