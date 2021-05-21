@@ -18,7 +18,8 @@ This means:
 
 ### Current known Pinebook Pro specific issues
 
-* The webcam does not work with the pre-installed camera app. It works with other applications however, so this is an app issue, rather than a driver issue.
+* **First-party Flatpak apps like Calculator, Camera, Mail, and Web are not pre-installed.** We don't yet have ARM builds for Flatpak, so in the meantime, you can `sudo apt install` these apps from Terminal.
+* The webcam does not work with the Camera app. It works with other applications however, so this is an app issue, rather than a driver issue.
 * The speakers do not turn off when headphones are plugged in and sound plays out of both.
 * Night light does not work.
 
