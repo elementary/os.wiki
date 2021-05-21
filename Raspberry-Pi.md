@@ -12,6 +12,7 @@ See the wiki sidebar (below on mobile) for instructions for downloading, install
 
 ### Current known Raspberry Pi specific issues
 
+* **First-party Flatpak apps like Calculator, Camera, Mail, and Web are not pre-installed.** We don't yet have ARM builds for Flatpak, so in the meantime, you can `sudo apt install` these apps from Terminal.
 * Night light does not work.
 
 ### elementary OS 6.0 known issues
