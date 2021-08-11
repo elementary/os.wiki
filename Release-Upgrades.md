@@ -55,13 +55,13 @@ While AppCenter apps are pay-what-you-can, the record of apps you've already pai
 
 Once your data is backed up, follow the [Installation guide](https://elementary.io/docs/installation) to install the latest version of elementary OS.
 
-### Restore Data
+## Restore Data
 
 Connect your external storage that contains your backed up files. Copy your Documents, Music, Pictures, Videos, and Downloads folders—along with any other desired folders—to your new Home folder in Files.
 
 >Recall the note earlier about hidden files; be sure you are only copying the hidden files you actually want, as old configuration data may cause your new installation to behave in unexpected ways. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
 
-To restore your AppCenter purchases, move the backed-up file to your home folder and follow the [restoration directions](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases).
+To restore your AppCenter purchases, move the backed-up file to your home folder and follow the [restoration directions](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Note that some apps may not be immediately available for the new release; contact the app developer for details.
 
 <!--
 ## TODO
