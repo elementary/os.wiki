@@ -43,13 +43,25 @@ In the Files app, move any files or folders you don't want to keep to the Trash 
 
 Your Home folder contains your Documents, Music, Pictures, Videos, and Downloads folders, along with any folders and files created by apps for your elementary OS user account. **Copy these folders to an external storage device**, e.g. using the Files app.
 
-Your Home folder also contains hidden folders and files created by the operating system or apps, often containing configuration data. You may want to back this data up for reference, but we do not recommend restoring it to start, as the configuration files here may conflict with new configuration files made in the new version of elementary OS. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
+>**Note:** Your Home folder also contains hidden folders and files created by the operating system or apps, often containing configuration data. You may want to back this data up for reference, but we do not recommend restoring it to start, as the configuration files here may conflict with new configuration files made in the new version of elementary OS. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
 
 <!-- Can/should we give more nuanced instructions for .hidden files? -->
 
 ### AppCenter purchases
 
 While AppCenter apps are pay-what-you-can, the record of apps you've already paid for can be [backed up and restored](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Copy the resulting file to your external storage device.
+
+## Install
+
+Once your data is backed up, follow the [Installation guide](https://elementary.io/docs/installation) to install the latest version of elementary OS.
+
+### Restore Data
+
+Connect your external storage that contains your backed up files. Copy your Documents, Music, Pictures, Videos, and Downloads folders—along with any other desired folders—to your new Home folder in Files.
+
+>Recall the note earlier about hidden files; be sure you are only copying the hidden files you actually want, as old configuration data may cause your new installation to behave in unexpected ways. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
+
+To restore your AppCenter purchases, move the backed-up file to your home folder and follow the [restoration directions](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases).
 
 <!--
 ## TODO
