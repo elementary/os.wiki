@@ -51,9 +51,11 @@ Your Home folder also contains hidden folders and files created by the operating
 
 While AppCenter apps are pay-what-you-can, the record of apps you've already paid for can be [backed up and restored](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Copy the resulting file to your external storage device.
 
+<!--
 ## TODO
 
 - Download and flash the latest elementary OS
 - Ensure hardware compatibility with "Demo Mode"
 - Install
 - Restore data
+-->
