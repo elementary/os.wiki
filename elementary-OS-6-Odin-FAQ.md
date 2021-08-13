@@ -48,4 +48,6 @@ If you're not on elementary OS:
 4. Search the list for key words from your issue; try a few different ways of phrasing it
 5. If you find your issue has already been reported, use the built-in :+1: reaction on the issue to mark it as affecting you, otherwise select the “New issue” button and follow the directions
 
+In either case, we may transfer your issue to the correct repository or mark it as a duplicate to keep the list of issues as organized as possible.
+
 [GitHub organization]: https://github.com/elementary
