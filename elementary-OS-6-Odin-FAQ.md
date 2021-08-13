@@ -31,3 +31,21 @@ Ubuntu repository packages remain available e.g. for developers via `apt` in the
 elementary OS 6 builds on an Ubuntu core. Ubuntu 20.04.3 LTS has been delayed due to an issue booting on certain EFI hardware, including some Dell machines. We were unaware of this when releasing OS 6, but are now aware and tracking the upstream issue—and we'll release an updated ISO once the issue is fixed and Ubuntu 20.04.3 LTS is released.
 
 In the meantime, there are a few workarounds that can be attempted; see [the issue](https://github.com/elementary/triage/issues/74).
+
+## Where can I report an issue or feedback I have?
+
+elementary OS is developed 100% in the open on our [GitHub organization]. If you're on elementary OS, we recommend using the built-in **Send Feedback** tool to ensure your issue or feedback goes to the right place:
+
+1. Open **System Settings** → **System** → **Send Feedback** (or search for “feedback” in the Applications Menu)
+2. Select what you think is the closest match from the list provided
+3. Follow the instructions in your web browser to file an issue
+
+If you're not on elementary OS:
+
+1. Visit our [GitHub organization] to view a list of all repositories
+2. Use the “Find a repository…” search to search for the closest match for where you're seeing an issue
+3. On a specific repository, select the “Issues” tab
+4. Search the list for key words from your issue; try a few different ways of phrasing it
+5. If you find your issue has already been reported, use the built-in :+1: reaction on the issue to mark it as affecting you, otherwise select the “New issue” button and follow the directions
+
+[GitHub organization]: https://github.com/elementary
