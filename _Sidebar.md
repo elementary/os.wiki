@@ -1,5 +1,6 @@
 # Users
 
+- [elementary OS 6 Odin FAQ](./elementary-OS-6-Odin-FAQ)
 - [Release Upgrades](./Release-Upgrades)
 
 # OS Developers
