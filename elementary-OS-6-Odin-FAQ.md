@@ -2,7 +2,7 @@ Thank you for your interest in elementary OS 6! We’ve been compiling some of t
 
 ## Can I upgrade from OS 5.1?
 
-Please see [Release Upgrades](./Release-Upgrades).
+We recommend backing up your data and reinstalling elementary OS. For more details, please see [Release Upgrades](./Release-Upgrades).
 
 ## Is AppCenter empty? Where are the apps?
 
