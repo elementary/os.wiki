@@ -32,6 +32,10 @@ elementary OS 6 builds on an Ubuntu core. Ubuntu 20.04.3 LTS has been delayed du
 
 In the meantime, there are a few workarounds that can be attempted; see [the issue](https://github.com/elementary/triage/issues/74).
 
+## Why can't I install in a virtual machine?
+
+We do not recommend installing in a virtual machine, as it won't perform as well as a full install. If you _are_ attempting to install in a virtual machine like VirtualBox, you may encounter [an issue](https://github.com/elementary/installer/issues/491) where the machine does not make the window large enough; you can try enabling EFI if possible but understand you may encounter other issues.
+
 ## Where can I report an issue or feedback I have?
 
 elementary OS is developed 100% in the open on our [GitHub organization]. If you're on elementary OS, we recommend using the built-in **Send Feedback** tool to ensure your issue or feedback goes to the right place:
