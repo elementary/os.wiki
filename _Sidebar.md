@@ -14,6 +14,7 @@
 
 - [OEM Recommendations](./OEM-Recommendations)
 - [OEM Partner Approval](./OEM-Partner-Approval)
+- [Creating a Custom Image](/Creating-a-Custom-Image)
 
 # Hardware
 
