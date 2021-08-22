@@ -36,6 +36,8 @@ In the meantime, there are a few workarounds that can be attempted; see [the iss
 
 We do not recommend installing in a virtual machine, as it won't perform as well as a full install. If you _are_ attempting to install in a virtual machine like VirtualBox, you may encounter [an issue](https://github.com/elementary/installer/issues/491) where the machine does not make the window large enough; you can try enabling EFI if possible but understand you may encounter other issues.
 
+We've also heard that GNOME Boxes offers a better default virtual machine experience with elementary OS than other virtual machine software, but your experience may vary.
+
 ## Where can I report an issue or feedback I have?
 
 elementary OS is developed 100% in the open on our [GitHub organization]. If you're on elementary OS, we recommend using the built-in **Send Feedback** tool to ensure your issue or feedback goes to the right place:
