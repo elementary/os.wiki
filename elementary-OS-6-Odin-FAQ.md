@@ -1,10 +1,15 @@
 Thank you for your interest in elementary OS 6! We’ve been compiling some of the most frequently-asked questions about the release here.
 
-## Can I upgrade from OS 5.1?
+<details><summary><strong>
+Can I upgrade from OS 5.1?
+</strong></summary>
 
 We recommend backing up your data and reinstalling elementary OS. For more details, please see [Release Upgrades](./Release-Upgrades).
+</details>
 
-## Is AppCenter empty? Where are the apps?
+<details><summary><strong>
+Is AppCenter empty? Where are the apps?
+</strong></summary>
 
 ### AppStream Data
 
@@ -25,20 +30,29 @@ Apps that are packaged by Ubuntu as Debian packages in the Ubuntu LTS repositori
 If you're looking to install the most up-to-date apps that were not explicitly designed for elementary OS, we recommend [Flathub](https://flathub.org) where apps are typically kept up to date and oftentimes provided by the app authors themselves. After installing one app from Flathub, that app's updates and all other apps from Flathub will show up in AppCenter.
 
 Ubuntu repository packages remain available e.g. for developers via `apt` in the Terminal.
+</details>
 
-## Why won't the installer or OS boot on my hardware?
+<details><summary><strong>
+Why won't the installer or OS boot on my hardware?
+</strong></summary>
 
 elementary OS 6 builds on an Ubuntu core. Ubuntu 20.04.3 LTS has been delayed due to an issue booting on certain EFI hardware, including some Dell machines. We were unaware of this when releasing OS 6, but are now aware and tracking the upstream issue—and we'll release an updated ISO once the issue is fixed and Ubuntu 20.04.3 LTS is released.
 
 In the meantime, there are a few workarounds that can be attempted; see [the issue](https://github.com/elementary/triage/issues/74).
+</details>
 
-## Why can't I install in a virtual machine?
+<details><summary><strong>
+Why can't I install in a virtual machine?
+</strong></summary>
 
 We do not recommend installing in a virtual machine, as it won't perform as well as a full install. If you _are_ attempting to install in a virtual machine like VirtualBox, you may encounter [an issue](https://github.com/elementary/installer/issues/491) where the machine does not make the window large enough; you can try enabling EFI if possible but understand you may encounter other issues.
 
 We've also heard that GNOME Boxes offers a better default virtual machine experience with elementary OS than other virtual machine software, but your experience may vary.
+</details>
 
-## Where can I report an issue or feedback I have?
+<details><summary><strong>
+Where can I report an issue or feedback I have?
+</strong></summary>
 
 elementary OS is developed 100% in the open on our [GitHub organization]. If you're on elementary OS, we recommend using the built-in **Send Feedback** tool to ensure your issue or feedback goes to the right place:
 
@@ -57,3 +71,4 @@ If you're not on elementary OS:
 In either case, we may transfer your issue to the correct repository or mark it as a duplicate to keep the list of issues as organized as possible.
 
 [GitHub organization]: https://github.com/elementary
+</details>
