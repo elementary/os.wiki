@@ -36,9 +36,9 @@ Ubuntu repository packages remain available e.g. for developers via `apt` in the
 Why won't the installer or OS boot on my hardware?
 </strong></summary>
 
-elementary OS 6 builds on an Ubuntu core. Ubuntu 20.04.3 LTS has been delayed due to an issue booting on certain EFI hardware, including some Dell machines. We were unaware of this when releasing OS 6, but are now aware and tracking the upstream issue—and we'll release an updated ISO once the issue is fixed and Ubuntu 20.04.3 LTS is released.
+An issue booting elementary OS 6 on certain EFI hardware, including some Dell machines, was present in the original release. The issue has been fixed and a new download was published Wednesday, August 25 at 1900 UTC at [elementary.io](https://elementary.io). 
 
-In the meantime, there are a few workarounds that can be attempted; see [the issue](https://github.com/elementary/triage/issues/74).
+Previous elementary OS 6 email receipts will link to the fixed download.
 </details>
 
 <details><summary><strong>
