@@ -1,4 +1,4 @@
-Thank you for your interest in elementary OS 6! We’ve been compiling some of the most frequently-asked questions about the release here.
+Thank you for your interest in elementary OS 6.1! We’ve been compiling some of the most frequently-asked questions about the release here.
 
 <details><summary><strong>
 Can I upgrade from OS 6?
