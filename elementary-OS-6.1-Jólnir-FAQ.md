@@ -10,7 +10,7 @@ If you’re coming from an older version of elementary OS (e.g. elementary OS 5.
 </details>
 
 <details><summary><strong>
-Is AppCenter empty? Where are the apps?
+Where are the AppCenter apps?
 </strong></summary>
 
 ### AppStream Data
