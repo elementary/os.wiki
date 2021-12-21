@@ -33,7 +33,7 @@ Ubuntu repository packages remain available e.g. for developers via `apt` in the
 </details>
 
 <details><summary><strong>
-Why can't I install in a virtual machine?
+Can I install in a virtual machine?
 </strong></summary>
 
 We do not recommend installing in a virtual machine, as it won't perform as well as a full install. If you _are_ attempting to install in a virtual machine like VirtualBox, you may encounter [an issue](https://github.com/elementary/installer/issues/491) where the machine does not make the window large enough; you can try enabling EFI if possible but understand you may encounter other issues.
