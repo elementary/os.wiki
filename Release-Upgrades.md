@@ -62,7 +62,7 @@ Connect your external storage that contains your backed up files. Copy your Docu
 
 >Recall the note earlier about hidden files; be sure you are only copying the hidden files you actually want, as old configuration data may cause your new installation to behave in unexpected ways. To see these files, choose to show hidden files from the context menu, or press <kbd>Ctrl</kbd><kbd>H</kbd>.
 
-To restore your AppCenter purchases, move the backed-up file to your home folder and follow the [restoration directions](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Note that some apps may not be immediately available for the new release; contact the app developer for details.
+To restore your AppCenter purchases, move the backed-up file to your home folder and follow the [restoration directions](https://github.com/elementary/appcenter/wiki/Saving-and-Restoring-Purchases). Note that some apps from OS 5.1 or earlier may not be immediately available for the OS 6 or newer release; contact the app developer for details.
 
 <!--
 ## TODO
