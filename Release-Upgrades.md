@@ -18,6 +18,7 @@ Different parts of elementary OS have different support processes:
   5 Juno                | Oct 16, 2018 | 18.04 LTS      | April 2023
   5.1 Hera              | Dec 3, 2019  | 18.04 LTS      | April 2023
   6 Odin                | Aug 10, 2021 | 20.04 LTS      | April 2025
+  6.1 Jólnir            | Aug 10, 2021 | 20.04 LTS      | April 2025
 
 # Performing a Release Upgrade
 
