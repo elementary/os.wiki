@@ -7,6 +7,8 @@
 - distinst recovery partition
   - I don't think it's practical as we don't have this partition already on OS 6
 - OSTree (eventually)
+  - Endless OS (Debian-based builds, build tools convert Debian-to-OSTree)
+  - Fedora Silverblue with RPM-OSTree
 - [ubuntu-release-upgrader](https://code.launchpad.net/ubuntu-release-upgrader)
   - Runs in-session, not sure if it supports LTS→LTS, but might serve as a reference
 - [pop-upgrade](https://github.com/pop-os/upgrade)
