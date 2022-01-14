@@ -2,12 +2,18 @@
 
 ## Related tech
 
-- PackageKit offline upgrades
+- PackageKit offline updates
+  - Fedora and GNOME OS (and GNOME Software) support this, but use it for all distro updates afaict; can we use it for just an OS version upgrade?
 - distinst recovery partition
+  - I don't think it's practical as we don't have this partition already on OS 6
 - OSTree (eventually)
 - [ubuntu-release-upgrader](https://code.launchpad.net/ubuntu-release-upgrader)
+  - Runs in-session, not sure if it supports LTS→LTS, but might serve as a reference
 - [pop-upgrade](https://github.com/pop-os/upgrade)
+  - afaict does the same approach as ubuntu-release-upgrader, possibly with more safeguards
+  - probably not usable for us, but might serve as another reference
 - Marius's [upgrade WIP upgrade tool](https://github.com/meisenzahl/upgrade)
+  - also in-session atm; edits sources and does apt upgrade
 
 ## Cassidy's thoughts (in no particular order):
 
