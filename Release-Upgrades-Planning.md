@@ -24,7 +24,7 @@
   - upgrading in place can break icons, fonts, etc. and can fail hard if interrupted
   - But does OS 6/Ubuntu 20.04 support the PackageKit stuff we'd need for offline upgrades?
 - Flatpaks should be an easy migration; everything should be self-contained
-- Bail if custom PPAs? Or big warning.
+- Bail if custom PPAs? Or big warning, and comment out the non-stock sources
   - Are there other situations we'd want to bail/warn on?
 - Stand-alone "OS 7 Upgrade" app might be the best route?
   - less need to push out updates to AppCenter, System Settings, etc.
