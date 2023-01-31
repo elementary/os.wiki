@@ -1,6 +1,5 @@
 # Users
 
-- [OS 6.1 Jólnir FAQ](./elementary-OS-6.1-Jólnir-FAQ)
 - [OS 7 Horus FAQ](./OS-7-Horus-FAQ)
 - [Release Upgrades](./Release-Upgrades)
 
