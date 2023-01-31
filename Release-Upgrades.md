@@ -4,11 +4,11 @@ elementary OS gets frequent and rapid updates from elementary, third-party app d
 
 Different parts of elementary OS have different support processes:
 
-- **elementary** delivers bug fixes, new features, updates to the desktop experience, and app updates at least until the next OS version is in development; typically around 1–2 years. Severe bug fixes and security updates may be released even longer.
+- **elementary** delivers bug fixes, new features, updates to the desktop experience, and app updates at least until the next OS version is in development; typically around 1–2 years. Severe bug fixes and security updates may be released even longer. Several default apps may receive updates in perpetuity.
 
 - **Point-release upgrades** happen alongside regular operating system updates; for example, elementary OS 5 was upgraded to elementary OS 5.1, bringing major new features, app updates, and more.
 
-- **Third-party AppCenter app developers** set their own release schedules and can support their apps on each elementary OS release in perpetuity. In reality, app developers typically support and develop for at least the latest released version of elementary OS.
+- **Third-party AppCenter app developers** set their own release schedules and can support their apps on each elementary OS release in perpetuity.
 
 - **The underlying operating system**, libraries, and security-related components are updated and supported by Canonical according to the corresponding Ubuntu release's [support cycle](https://ubuntu.com/about/release-cycle): 
 
@@ -19,10 +19,11 @@ Different parts of elementary OS have different support processes:
   5.1 Hera              | Dec 3, 2019  | 18.04 LTS      | April 2023
   6 Odin                | Aug 10, 2021 | 20.04 LTS      | April 2025
   6.1 Jólnir            | Dec 20, 2021 | 20.04 LTS      | April 2025
+  7.0 Horus             | Jan 31, 2023 | 22.04 LTS      | April 2027
 
 # Performing a Release Upgrade
 
-While point-release upgrades (like elementary OS 5 to 5.1) happen alongside regular updates, elementary OS does not currently offer an automated way to upgrade between major versions (like OS 5 to 6); however, it is straightforward to manually install the latest version while retaining your personal data.
+While point-release upgrades (like elementary OS 6 to 6.1) happen alongside regular updates, elementary OS does not currently offer an automated way to upgrade between major versions (like OS 6 to 7); however, it is straightforward to manually install the latest version while retaining your personal data.
 
 ## Back up
 
