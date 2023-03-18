@@ -21,7 +21,8 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
 5. Force an import of the metapackages repository on Launchpad: https://code.launchpad.net/~elementary-os/elementaryos/+git/metapackages
 6. Create a new recipe from this repository pointing to the new codename branch, this should be named like `seed-metapackages-lunar-daily`
 7. Enable the new codename for the `overlay` package and request a build: https://code.launchpad.net/~elementary-os/+recipe/os-patches-enabler
-8. Wait for the builds to complete and publish! :tea:
+8. Enable the new codename for the `icons` package and request a build: https://code.launchpad.net/~elementary-os/+recipe/icons-daily
+9. Wait for the builds to complete and publish! :tea:
 
 ### Building the Docker containers
 
