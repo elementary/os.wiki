@@ -24,12 +24,15 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
 8. Enable the new codename for the `icons` package and request a build: https://code.launchpad.net/~elementary-os/+recipe/icons-daily
 9. Wait for the builds to complete and publish! :tea:
 
-### Building the Docker containers
+### Building the Docker container
 
 1. Once the Launchpad builds above are completed, clone https://github.com/elementary/docker
 2. Copy the previous unstable (`horus-unstable`) folder to a new codename (e.g. `ubuntu-lunar-unstable`)
 3. Modify the Dockerfile in the new folder, replacing the old codename with new `jammy` -> `lunar`
-4. Do a test build of the Docker container with:
+4. Do a test build of the Docker image with:
 ```
 docker build .
 ```
+5. If there are no failures, add the new folder name to the lists in `.github/workflows/ci.yml` and `.github/workflows/test.yml`
+6. Optionally symlink `development-target` to the new folder if you want every repository to be tested against this new docker image.
+7. Push the changes to the repository
