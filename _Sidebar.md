@@ -9,6 +9,7 @@
 - [Testing ISO Images](./Testing-ISO-Images)
 - [App Release Process](./Release-Process)
 - [Launchpad PPAs](./Launchpad-PPAs)
+- [Bootstrapping a new OS version](Preparing-a-new-release-based-on-a-new-Ubuntu-codename)
 
 # OEMs
 
