@@ -36,3 +36,6 @@ docker build .
 5. If there are no failures, add the new folder name to the lists in `.github/workflows/ci.yml` and `.github/workflows/test.yml`
 6. Optionally symlink `development-target` to the new folder if you want every repository to be tested against this new docker image.
 7. Push the changes to the repository
+
+### Building the important packages
+
