@@ -21,4 +21,14 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
 5. Force an import of the metapackages repository on Launchpad: https://code.launchpad.net/~elementary-os/elementaryos/+git/metapackages
 6. Create a new recipe from this repository pointing to the new codename branch, this should be named like `seed-metapackages-lunar-daily`
 7. Enable the new codename for the `overlay` package and request a build: https://code.launchpad.net/~elementary-os/+recipe/os-patches-enabler
-7. Wait for the builds to complete and publish! :tea: 
+8. Wait for the builds to complete and publish! :tea:
+
+### Building the Docker containers
+
+1. Once the Launchpad builds above are completed, clone https://github.com/elementary/docker
+2. Copy the previous unstable (`horus-unstable`) folder to a new codename (e.g. `ubuntu-lunar-unstable`)
+3. Modify the Dockerfile in the new folder, replacing the old codename with new `jammy` -> `lunar`
+4. Do a test build of the Docker container with:
+```
+docker build .
+```
