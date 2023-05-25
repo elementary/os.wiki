@@ -42,4 +42,8 @@ docker build .
 7. Push the changes to the repository
 
 ### Building the important packages
+Next is juggling package dependencies to get things published to the PPA in the right order. You may wish to locally run the Docker container created above and test these packages build against new library versions before enabling the Launchpad recipes. 
 
+1. Enable the new codename for the `granite7` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/granite-7-daily
+2. If the GTK3 version of `granite` is still relevant at the time of reading, enable the new codename and request a build: https://code.launchpad.net/~elementary-os/+recipe/granite-daily
+3. Wait for the granite packages to build and publish before continuing :tea: 
