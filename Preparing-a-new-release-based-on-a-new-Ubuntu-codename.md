@@ -6,7 +6,8 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
 
 1. Clone https://github.com/elementary/metapackages
     1. Create a new branch for the new Ubuntu release (e.g. `lunar`) from the previous Ubuntu release branch (e.g. `jammy`)
-    2. Push new branch to repo
+    2. In the new branch, in `update.cfg` replace instances of previous Ubuntu release with the new one.
+    3. Commit and push new branch to repo
 2. Clone https://github.com/elementary/seeds
     1. Create a new branch for the new Ubuntu release (e.g. `lunar`) from the previous Ubuntu release branch (e.g. `jammy`)
     2. In the new branch, in `.github/workflows/update.yml` replace instances of previous Ubuntu release with the new one.
