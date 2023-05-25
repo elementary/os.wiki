@@ -51,3 +51,9 @@ Next is juggling package dependencies to get things published to the PPA in the 
 5. Wait for gala to build and publish before continuing :tea:
 6. Enable the new codename for the `wingpanel` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/wingpanel-daily
 7. Enable the new codename for the `switchboard` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/switchboard-daily
+
+### Other packages
+
+Once the above important packages have been built, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. Here's a (possibly incomplete) list:
+
+- https://code.launchpad.net/~elementary-os/+recipe/appcenter-daily
