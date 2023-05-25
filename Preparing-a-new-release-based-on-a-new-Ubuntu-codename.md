@@ -47,3 +47,5 @@ Next is juggling package dependencies to get things published to the PPA in the 
 1. Enable the new codename for the `granite7` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/granite-7-daily
 2. If the GTK3 version of `granite` is still relevant at the time of reading, enable the new codename and request a build: https://code.launchpad.net/~elementary-os/+recipe/granite-daily
 3. Wait for the granite packages to build and publish before continuing :tea: 
+4. Enable the new codename for the `gala` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/gala-daily
+5. Wait for gala to build and publish before continuing :tea:
