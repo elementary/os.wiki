@@ -72,3 +72,14 @@ Once the above important packages have been built, it should be possible to enab
 - https://code.launchpad.net/~elementary-os/+recipe/onboarding-daily
 - https://code.launchpad.net/~elementary-os/+recipe/portals-daily
 - https://code.launchpad.net/~elementary-os/+recipe/screenshot-tool-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-bluetooth-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-daemon-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-mouse-touchpad-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-a11y-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-applications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-datetime-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-locale-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-notifications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-power-daily
+- https://code.launchpad.net/~elementary-os/+recipe/shortcut-overlay-daily
