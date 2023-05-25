@@ -62,3 +62,4 @@ Once the above important packages have been built, it should be possible to enab
 - https://code.launchpad.net/~elementary-os/+recipe/wallpapers-daily
 - https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
 - https://code.launchpad.net/~elementary-os/+recipe/camera-daily
+- https://code.launchpad.net/~elementary-os/+recipe/code-daily
