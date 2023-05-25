@@ -63,3 +63,12 @@ Once the above important packages have been built, it should be possible to enab
 - https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
 - https://code.launchpad.net/~elementary-os/+recipe/camera-daily
 - https://code.launchpad.net/~elementary-os/+recipe/code-daily
+- https://code.launchpad.net/~elementary-os/+recipe/feedback-daily
+- https://code.launchpad.net/~elementary-os/+recipe/greeter-daily
+- https://code.launchpad.net/~elementary-os/+recipe/initial-setup-daily
+- https://code.launchpad.net/~elementary-os/+recipe/mail-daily
+- https://code.launchpad.net/~elementary-os/+recipe/music-daily
+- https://code.launchpad.net/~elementary-os/+recipe/notifications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/onboarding-daily
+- https://code.launchpad.net/~elementary-os/+recipe/portals-daily
+- https://code.launchpad.net/~elementary-os/+recipe/screenshot-tool-daily
