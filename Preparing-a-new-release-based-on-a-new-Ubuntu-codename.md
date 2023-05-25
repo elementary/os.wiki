@@ -54,6 +54,11 @@ Next is juggling package dependencies to get things published to the PPA in the 
 
 ### Other packages
 
-Once the above important packages have been built, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. Here's a (possibly incomplete) list:
+Once the above important packages have been built, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. Here's a (possibly incomplete/outdated) list:
 
 - https://code.launchpad.net/~elementary-os/+recipe/appcenter-daily
+- https://code.launchpad.net/~elementary-os/+recipe/default-settings-daily
+- https://code.launchpad.net/~elementary-os/+recipe/elementary-fonts-daily
+- https://code.launchpad.net/~elementary-os/+recipe/wallpapers-daily
+- https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
+- https://code.launchpad.net/~elementary-os/+recipe/camera-daily
