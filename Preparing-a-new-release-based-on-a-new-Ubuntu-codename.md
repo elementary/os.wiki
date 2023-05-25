@@ -49,3 +49,5 @@ Next is juggling package dependencies to get things published to the PPA in the 
 3. Wait for the granite packages to build and publish before continuing :tea: 
 4. Enable the new codename for the `gala` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/gala-daily
 5. Wait for gala to build and publish before continuing :tea:
+6. Enable the new codename for the `wingpanel` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/wingpanel-daily
+7. Enable the new codename for the `switchboard` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/switchboard-daily
