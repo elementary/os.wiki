@@ -12,14 +12,14 @@ Different parts of elementary OS have different support processes:
 
 - **The underlying operating system**, libraries, and security-related components are updated and supported by Canonical according to the corresponding Ubuntu release's [support cycle](https://ubuntu.com/about/release-cycle): 
 
-  elementary OS Version | Released        | Ubuntu Release | Ubuntu Maintenance Updates
-  --------------------- | --------------- | -------------- | ---------------------------
-  ~~0.4 Loki~~          | ~~Sep 9, 2016~~ | ~~16.04 LTS~~  | ~~April 2021~~
-  5 Juno                | Oct 16, 2018    | 18.04 LTS      | April 2023
-  5.1 Hera              | Dec 3, 2019     | 18.04 LTS      | April 2023
-  6 Odin                | Aug 10, 2021    | 20.04 LTS      | April 2025
-  6.1 Jólnir            | Dec 20, 2021    | 20.04 LTS      | April 2025
-  7.0 Horus             | Jan 31, 2023    | 22.04 LTS      | April 2027
+  elementary OS Version | Released         | Ubuntu Release | Ubuntu Maintenance Updates
+  --------------------- | ---------------- | -------------- | ---------------------------
+  ~~0.4 Loki~~          | ~~Sep 9, 2016~~  | ~~16.04 LTS~~  | ~~April 2021~~
+  ~~5 Juno~~            | ~~Oct 16, 2018~~ | ~~18.04 LTS~~  | ~~April 2023~~
+  ~~5.1 Hera~~          | ~~Dec 3, 2019~~  | ~~18.04 LTS~~  | ~~April 2023~~
+  6 Odin                | Aug 10, 2021     | 20.04 LTS      | April 2025
+  6.1 Jólnir            | Dec 20, 2021     | 20.04 LTS      | April 2025
+  7.0 Horus             | Jan 31, 2023     | 22.04 LTS      | April 2027
 
 # Performing a Release Upgrade
 
