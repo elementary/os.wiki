@@ -50,3 +50,10 @@ In either case, we may transfer your issue to the correct repository or mark it 
 
 [GitHub organization]: https://github.com/elementary
 </details>
+
+<details><summary><strong>
+Where can I get help?
+</strong></summary>
+
+Support for elementary OS is provided for free by the community. You can find useful guides and links to community help pages [on our website](https://elementary.io/support)
+</details
