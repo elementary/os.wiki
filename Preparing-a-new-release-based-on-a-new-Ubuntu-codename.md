@@ -38,8 +38,9 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
 docker build .
 ```
 5. If there are no failures, add the new folder name to the lists in `.github/workflows/ci.yml` and `.github/workflows/test.yml`
-6. Optionally symlink `development-target` to the new folder if you want every repository to be tested against this new docker image.
 7. Push the changes to the repository
+
+**Note:** Once some of the packages have been built against this codename as per below, you may optionally symlink `development-target` to have the GitHub CI workflows run against the new codename.
 
 ### Building the important packages
 Next is juggling package dependencies to get things published to the PPA in the right order. You may wish to locally run the Docker container created above and test these packages build against new library versions before enabling the Launchpad recipes. 
