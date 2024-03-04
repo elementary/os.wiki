@@ -1,6 +1,6 @@
 # Users
 
-- [OS 7 Horus FAQ](./OS-7-Horus-FAQ)
+- [OS 7.1 FAQ](./OS-7.1-FAQ)
 - [Release Upgrades](./Release-Upgrades)
 
 # OS Developers
