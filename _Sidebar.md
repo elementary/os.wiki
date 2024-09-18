@@ -26,7 +26,3 @@
 - [**Raspberry Pi 4**](./Raspberry-Pi)
   - [Download & Verify](./Raspberry-Pi:-Download-&-Verify)
   - [Install](./Raspberry-Pi:-Install)
-
-# Other
-
-- [Target Market](./Target-Market)
