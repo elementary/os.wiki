@@ -30,4 +30,3 @@
 # Other
 
 - [Target Market](./Target-Market)
-- [Dark Style Preference](./Dark-Style-Preference)
