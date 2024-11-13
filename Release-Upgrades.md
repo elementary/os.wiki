@@ -20,6 +20,7 @@ Different parts of elementary OS have different support processes:
   6 Odin                | Aug 10, 2021     | 20.04 LTS      | April 2025
   6.1 Jólnir            | Dec 20, 2021     | 20.04 LTS      | April 2025
   7.0 Horus             | Jan 31, 2023     | 22.04 LTS      | April 2027
+  8.0 Circe             | TBD              | 24.04 LTS      | April 2029
 
 # Performing a Release Upgrade
 
