@@ -8,6 +8,15 @@ If you’re coming from an older version of elementary OS (e.g. OS 7.1 or older)
 </details>
 
 <details><summary><strong>
+Where’s the secret Dock settings?
+</strong></summary>
+
+OS 7.1 and before used Plank which came with a lot of extra options in a hidden dialog. These extra options aren’t supported by the new Dock which was written specifically for elementary OS and the secure session.
+
+You can still install Plank (or another dock program) via Terminal and use it instead of the new Dock, but it will only work in the Classic Session. Alternative docks will not work in the Secure Session. 
+</details>
+
+<details><summary><strong>
 Where are the cross platform apps I'm used to?
 </strong></summary>
 
