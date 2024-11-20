@@ -13,6 +13,8 @@ Where’s the secret Dock settings?
 
 OS 7.1 and before used Plank which came with a lot of extra options in a hidden dialog. These extra options aren’t supported by the new Dock which was written specifically for elementary OS and the secure session.
 
+If you relied on one of these hidden options, please use the Feedback to let us know so we can consider this feature in future updates!
+
 You can still install Plank (or another dock program) via Terminal and use it instead of the new Dock, but it will only work in the Classic Session. Alternative docks will not work in the Secure Session. 
 </details>
 
