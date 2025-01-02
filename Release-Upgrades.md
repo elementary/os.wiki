@@ -18,7 +18,7 @@ Different parts of elementary OS have different support processes:
   ~~5 Juno / 5.1 Hera~~ | ~~Oct 16 / Dec 3, 2018~~  | ~~18.04 LTS~~  | ~~April 2023~~
   6 Odin / 6.1 Jólnir   | Aug 10 / Dec 20, 2021     | 20.04 LTS      | April 2025
   7 Horus               | Jan 31, 2023              | 22.04 LTS      | April 2027
-  8 Circe               | TBD                       | 24.04 LTS      | April 2029
+  8 Circe               | Nov 26, 2024            #  | 24.04 LTS      | April 2029
 
 # Performing a Release Upgrade
 
