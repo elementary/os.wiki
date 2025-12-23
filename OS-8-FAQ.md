@@ -1,6 +1,22 @@
 Thank you for your interest in elementary OS 8! We’ve been compiling some of the most frequently-asked questions about the release here.
 
 <details><summary><strong>
+What is elementary OS?
+</strong></summary>
+
+elementary OS is a free software licensed, open source, Linux-based operating system developed by the California-based software company elementary, Inc.
+
+</details>
+
+<details><summary><strong>
+Who is elementary OS for?
+</strong></summary>
+
+elementary OS is made for folks wishing to use a non-invasive and non-exploitative operating system on their personal computers but aren’t the type of enthusiasts who want to tinker with complex operating system internals. It appeals especially to folks who are concerned about digital privacy and consent, inclusive design, and tech ethics.
+
+</details>
+
+<details><summary><strong>
 Can I upgrade from OS 7?
 </strong></summary>
 
