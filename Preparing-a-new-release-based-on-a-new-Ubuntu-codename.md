@@ -57,6 +57,11 @@ Next is juggling package dependencies to get things published to the PPA in the 
 
 Once the above important packages have been built and published, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. These should probably be built at least in this group order. Here's a (possibly incomplete/outdated) list:
 
+#### Libraries
+- https://code.launchpad.net/~elementary-os/+recipe/gala-daily
+- https://code.launchpad.net/~elementary-os/+recipe/granite-7-daily
+- https://code.launchpad.net/~elementary-os/+recipe/pantheon-wayland-daily
+
 #### Configs etc
 - https://code.launchpad.net/~elementary-os/+recipe/default-settings-daily
 - https://code.launchpad.net/~elementary-os/+recipe/elementary-fonts-daily
@@ -77,6 +82,7 @@ Once the above important packages have been built and published, it should be po
 - https://code.launchpad.net/~elementary-os/+recipe/dock-daily
 
 #### Panel and its plugins
+- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-daily
 - https://code.launchpad.net/~elementary-os/+recipe/slingshot-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-a11y-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-bluetooth-daily
