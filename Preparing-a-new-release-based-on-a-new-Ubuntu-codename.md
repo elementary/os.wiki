@@ -51,8 +51,7 @@ Next is juggling package dependencies to get things published to the PPA in the 
 4. Enable the new codename for the `gala` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/gala-daily
 5. Wait for gala to build and publish before continuing :tea:
 6. Enable the new codename for the `wingpanel` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/wingpanel-daily
-7. Enable the new codename for the `switchboard` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/switchboard-daily
-8. **NB:** At the time of reading, the `switchboard` package may have been replaced by the GTK4 `settings` package, so enable the new codename for that and build it too: https://code.launchpad.net/~elementary-os/+recipe/settings-daily
+7. Enable the new codename for the `settings` package, and request a build: https://code.launchpad.net/~elementary-os/+recipe/settings-daily
 
 ### Other packages
 
