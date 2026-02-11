@@ -55,74 +55,29 @@ Next is juggling package dependencies to get things published to the PPA in the 
 
 ### Other packages
 
-Once the above important packages have been built and published, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. Here's a (possibly incomplete/outdated) list:
+Once the above important packages have been built and published, it should be possible to enable the new codename for all other packages without bumping into too many dependency issues. These should probably be built at least in this group order. Here's a (possibly incomplete/outdated) list:
 
-- https://code.launchpad.net/~elementary-os/+recipe/appcenter-daily
+#### Configs etc
 - https://code.launchpad.net/~elementary-os/+recipe/default-settings-daily
 - https://code.launchpad.net/~elementary-os/+recipe/elementary-fonts-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wallpapers-daily
-- https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
-- https://code.launchpad.net/~elementary-os/+recipe/camera-daily
-- https://code.launchpad.net/~elementary-os/+recipe/code-daily
-- https://code.launchpad.net/~elementary-os/+recipe/feedback-daily
-- https://code.launchpad.net/~elementary-os/+recipe/greeter-daily
-- https://code.launchpad.net/~elementary-os/+recipe/initial-setup-daily
-- https://code.launchpad.net/~elementary-os/+recipe/mail-daily
-- https://code.launchpad.net/~elementary-os/+recipe/music-daily
-- https://code.launchpad.net/~elementary-os/+recipe/notifications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/onboarding-daily
-- https://code.launchpad.net/~elementary-os/+recipe/portals-daily
-- https://code.launchpad.net/~elementary-os/+recipe/screenshot-tool-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-bluetooth-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-daemon-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-mouse-touchpad-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-a11y-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-applications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-datetime-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-locale-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-notifications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/settings-power-daily
-- https://code.launchpad.net/~elementary-os/+recipe/shortcut-overlay-daily
-- https://code.launchpad.net/~elementary-os/+recipe/sideload-daily
+- https://code.launchpad.net/~elementary-os/+recipe/plymouth-theme-daily
+- https://code.launchpad.net/~elementary-os/+recipe/session-settings-daily
 - https://code.launchpad.net/~elementary-os/+recipe/sound-theme-daily
 - https://code.launchpad.net/~elementary-os/+recipe/stylesheet-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-wacom-daily
-- https://code.launchpad.net/~elementary-os/+recipe/tasks-daily
-- https://code.launchpad.net/~elementary-os/+recipe/terminal-daily
 - https://code.launchpad.net/~elementary-os/+recipe/vala-lint-daily
-- https://code.launchpad.net/~elementary-os/+recipe/videos-daily
-- https://code.launchpad.net/~elementary-os/+recipe/calendar-daily
-- https://code.launchpad.net/~elementary-os/+recipe/epiphany-daily
-- https://code.launchpad.net/~elementary-os/+recipe/evince-daily
-- https://code.launchpad.net/~elementary-os/+recipe/fileroller-daily
+
+#### Shell Components
+- https://code.launchpad.net/~elementary-os/+recipe/greeter-daily
+- https://code.launchpad.net/~elementary-os/+recipe/initial-setup-daily
+- https://code.launchpad.net/~elementary-os/+recipe/notifications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/onboarding-daily
 - https://code.launchpad.net/~elementary-os/+recipe/pantheon-agent-polkit-daily
-- https://code.launchpad.net/~elementary-os/+recipe/files-daily
-- https://code.launchpad.net/~elementary-os/+recipe/photos-daily
-- https://code.launchpad.net/~elementary-os/+recipe/session-settings-daily
+- https://code.launchpad.net/~elementary-os/+recipe/portals-daily
 - https://code.launchpad.net/~elementary-os/+recipe/dock-daily
-- https://code.launchpad.net/~elementary-os/+recipe/plymouth-theme-daily
+
+#### Panel and its plugins
 - https://code.launchpad.net/~elementary-os/+recipe/slingshot-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-a11y-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-about-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-applications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-bluetooth-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-datetime-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-display-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-keyboard-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-locale-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-mouse-touchpad-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-networking-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-notifications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-onlineaccounts-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-pantheon-shell-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-parental-controls-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-power-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-printers-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-security-privacy-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-sharing-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-sound-daily
-- https://code.launchpad.net/~elementary-os/+recipe/switchboard-plug-users-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-a11y-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-bluetooth-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-datetime-daily
@@ -133,3 +88,50 @@ Once the above important packages have been built and published, it should be po
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-power-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-session-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-sound-daily
+
+#### System Settings and its plugins
+- https://code.launchpad.net/~elementary-os/+recipe/settings-daemon-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-applications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-bluetooth-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-datetime-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-desktop-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-display-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-keyboard-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-locale-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-mouse-touchpad-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-network-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-notifications-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-onlineaccounts-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-power-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-printers-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-screentime-limits-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-security-privacy-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-sharing-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-sound-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-system-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-useraccounts-daily
+- https://code.launchpad.net/~elementary-os/+recipe/settings-wacom-daily
+
+#### Deb Apps
+- https://code.launchpad.net/~elementary-os/+recipe/appcenter-daily
+- https://code.launchpad.net/~elementary-os/+recipe/calendar-daily
+- https://code.launchpad.net/~elementary-os/+recipe/code-daily
+- https://code.launchpad.net/~elementary-os/+recipe/files-daily
+- https://code.launchpad.net/~elementary-os/+recipe/feedback-daily
+- https://code.launchpad.net/~elementary-os/+recipe/mail-daily
+- https://code.launchpad.net/~elementary-os/+recipe/photos-daily
+- https://code.launchpad.net/~elementary-os/+recipe/shortcut-overlay-daily
+- https://code.launchpad.net/~elementary-os/+recipe/sideload-daily
+- https://code.launchpad.net/~elementary-os/+recipe/tasks-daily
+- https://code.launchpad.net/~elementary-os/+recipe/terminal-daily
+
+#### Flatpak Apps
+- https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
+- https://code.launchpad.net/~elementary-os/+recipe/camera-daily
+- https://code.launchpad.net/~elementary-os/+recipe/epiphany-daily
+- https://code.launchpad.net/~elementary-os/+recipe/evince-daily
+- https://code.launchpad.net/~elementary-os/+recipe/fileroller-daily
+- https://code.launchpad.net/~elementary-os/+recipe/screenshot-tool-daily
+- https://code.launchpad.net/~elementary-os/+recipe/music-daily
+- https://code.launchpad.net/~elementary-os/+recipe/videos-daily
