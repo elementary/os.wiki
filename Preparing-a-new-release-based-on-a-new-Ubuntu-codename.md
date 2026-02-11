@@ -133,6 +133,7 @@ Once the above important packages have been built and published, it should be po
 - https://code.launchpad.net/~elementary-os/+recipe/terminal-daily
 
 #### Flatpak Apps
+⚠️ By the time you read this we should be using flatpak preload instead!
 - https://code.launchpad.net/~elementary-os/+recipe/calculator-daily
 - https://code.launchpad.net/~elementary-os/+recipe/camera-daily
 - https://code.launchpad.net/~elementary-os/+recipe/epiphany-daily
