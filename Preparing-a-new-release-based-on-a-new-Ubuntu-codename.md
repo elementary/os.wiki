@@ -83,16 +83,16 @@ Once the above important packages have been built and published, it should be po
 
 #### Panel and its plugins
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-bluetooth-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-datetime-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-keyboard-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-nightlight-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-power-daily
+- https://code.launchpad.net/~elementary-os/+recipe/quick-settings-daily
+
 - https://code.launchpad.net/~elementary-os/+recipe/slingshot-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-a11y-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-bluetooth-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-datetime-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-keyboard-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-network-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-nightlight-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-notifications-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-power-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-session-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-sound-daily
 
 #### System Settings and its plugins
