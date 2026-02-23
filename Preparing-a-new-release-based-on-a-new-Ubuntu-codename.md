@@ -73,6 +73,7 @@ Once the above important packages have been built and published, it should be po
 - https://code.launchpad.net/~elementary-os/+recipe/vala-lint-daily
 
 #### Shell Components
+- https://code.launchpad.net/~elementary-os/+recipe/bluetooth-daemon-daily
 - https://code.launchpad.net/~elementary-os/+recipe/greeter-daily
 - https://code.launchpad.net/~elementary-os/+recipe/initial-setup-daily
 - https://code.launchpad.net/~elementary-os/+recipe/notifications-daily
