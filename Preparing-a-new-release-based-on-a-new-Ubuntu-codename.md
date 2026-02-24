@@ -60,6 +60,7 @@ Once the above important packages have been built and published, it should be po
 #### Libraries
 - https://code.launchpad.net/~elementary-os/+recipe/gala-daily
 - https://code.launchpad.net/~elementary-os/+recipe/granite-7-daily
+- https://code.launchpad.net/~elementary-os/+recipe/livechart2-daily
 - https://code.launchpad.net/~elementary-os/+recipe/pantheon-wayland-daily
 
 #### Configs etc
