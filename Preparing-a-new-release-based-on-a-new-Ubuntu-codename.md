@@ -21,7 +21,7 @@ We will use a switch from Ubuntu `jammy` to Ubuntu `lunar` as an example.
     4. Commit and push new branch to repo
 3. Wait for the GitHub actions runs to complete on both repositories.
 4. The new branch of https://github.com/elementary/metapackages should be committed to by the GitHub actions.
-    1. Take note of any removed packages from these commits. This forms the list of packages that need to be built in Launchpad for the new codename. (e.g. https://github.com/elementary/metapackages/commit/bc133fb5d22a36574a00ec9d999e6ae7afc5e135)
+    1. Take note of any removed packages from these commits. This forms the list of packages that need to be built in Launchpad for the new codename. (e.g. https://github.com/elementary/metapackages/compare/noble...resolute)
 5. Force an import of the metapackages repository on Launchpad: https://code.launchpad.net/~elementary-os/elementaryos/+git/metapackages
 6. Create a new recipe from this repository pointing to the new codename branch, this should be named like `seed-metapackages-lunar-daily`
 7. Enable the new codename for the `overlay` package and request a build: https://code.launchpad.net/~elementary-os/+recipe/os-patches-enabler
