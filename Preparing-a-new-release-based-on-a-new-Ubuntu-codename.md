@@ -88,13 +88,13 @@ Once the above important packages have been built and published, it should be po
 - https://code.launchpad.net/~elementary-os/+recipe/panel-bluetooth-daily
 - https://code.launchpad.net/~elementary-os/+recipe/panel-datetime-daily
 - https://code.launchpad.net/~elementary-os/+recipe/panel-keyboard-daily
+- https://code.launchpad.net/~elementary-os/+recipe/panel-network-daily
 - https://code.launchpad.net/~elementary-os/+recipe/panel-nightlight-daily
 - https://code.launchpad.net/~elementary-os/+recipe/panel-notifications-daily
 - https://code.launchpad.net/~elementary-os/+recipe/panel-power-daily
 - https://code.launchpad.net/~elementary-os/+recipe/quick-settings-daily
 
 - https://code.launchpad.net/~elementary-os/+recipe/slingshot-daily
-- https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-network-daily
 - https://code.launchpad.net/~elementary-os/+recipe/wingpanel-indicator-sound-daily
 
 #### System Settings and its plugins
