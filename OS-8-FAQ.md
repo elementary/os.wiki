@@ -18,4 +18,4 @@ If you're still unable to find the information you're looking for, consider join
 
 ### Does elementary OS work on Apple Silicon Mac natively?
 
-No, we don't support installing elementary OS on Apple Silicon as a bare metal. However, you can install it on virtual machines e.g. using [UTM](https://mac.getutm.app/).
+No, due to technical differences, you cannot currently boot elementary OS directly on Apple Silicon Macs (e.g. "bare metal", "dual-boot"). In order to run elementary OS on Apple Silicon, you must first boot into macOS, and then install the 64-bit ARM version using a virtual machine application (e.g. [UTM](https://mac.getutm.app/), [Parallels](https://www.parallels.com/)), where it will run inside of macOS without Intel translation.
