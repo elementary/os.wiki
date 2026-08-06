@@ -16,6 +16,6 @@ See also [Q&A here](https://github.com/orgs/elementary/discussions/categories/q-
 
 If you're still unable to find the information you're looking for, consider joining our [Discord community chat](https://discord.com/invite/kwRyqGCzm5) to ask a community volunteer for help.
 
-### Does elementary OS works on Apple Silicon Mac natively?
+### Does elementary OS work on Apple Silicon Mac natively?
 
 No, we don't support installing elementary OS on Apple Silicon as a bare metal. However, you can install it on virtual machines e.g. using [UTM](https://mac.getutm.app/).
