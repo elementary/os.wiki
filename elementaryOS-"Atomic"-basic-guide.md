@@ -99,6 +99,10 @@ Once enable, the feature will auto-update with the base system
 - driver-nvidia : Nvidia-open driver from Ubuntu Restricted
 - driver-broadcom: WL driver from Ubuntu Restricted
 
+### Debugging feature installation (no such target or similar)
+Directly after running `sudo updatectl enable --now {feature}`, run `sudo systemctl status systemd-sysupdated`.
+There should be a clear error
+
 ## Hardware support
 
 Requires a full disk to be wiped, same disk dual boot is not supported
