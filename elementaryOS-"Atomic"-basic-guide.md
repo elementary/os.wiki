@@ -50,9 +50,36 @@ elementaryOS atomic uses a bunch of new technologies you might never have heard 
 2. Update
 `sudo sysupdate update {IMAGE_VERSION}`
 
-## Packages
+## Installing software
 
-//TODO
+### Flatpaks
+
+The recommended way to install software is via AppCenter and Flatpak. </br>
+Simply open AppCenter, and install your apps! </br>
+AppCenter and Flathub are enabled by default
+
+### CLI and dev tools
+
+CLI package managers on elementaryOS are WIP, but you can use the following:
+
+- [LinuxBrew](https://docs.brew.sh/Homebrew-on-Linux) (Recommended)
+- [Distrobox](https://distrobox.it/) (Preinstalled)
+
+### Other formats
+
+### Snaps
+Snaps are removed, not supported and cannot be installed
+
+### NixPkgs
+Vanilla NixPkgs does works, but is not tested, supported or recommended.
+This is only here so no ones asks.
+
+### AppImages
+AppImages are not supported.
+
+"Modern" AppImages using fuse3 will work like on any other distro.
+Legacy type2 AppImage will usually not work at all.
+
 
 
 ## Enabling optional features
@@ -74,7 +101,7 @@ Once enable, the feature will auto-update with the base system
 
 ## Hardware support
 
-Requires a full disk to be wipe, same disk dual boot is not supported
+Requires a full disk to be wiped, same disk dual boot is not supported
 
 - UEFI only
 - 4gb ram minimum
@@ -82,6 +109,11 @@ Requires a full disk to be wipe, same disk dual boot is not supported
 - SSD (recommended)
 - TPM2 (optional)
 - SecureBoot (optional)
+
+For flashing, an USB3 is highly recommended, USB2 will work, but will take quite a long time.
+The USB drive must be at least 8GB, and flashed with a standard flashing app (no Ventoy or similar).
+[Impression](https://flathub.org/en/apps/io.gitlab.adhami3310.Impression) is well tested with elementaryOS atomic.
+Others, like BalenaEtcher, FedoraWriter and many more should also work.
 
 ### Proprietary support via features
 - Nvidia-Open (Only for modern-ish GPUs, see [compatible GPUs list](https://github.com/nvidia/open-gpu-kernel-modules#compatible-gpus))
