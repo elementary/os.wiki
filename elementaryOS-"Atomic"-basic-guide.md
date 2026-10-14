@@ -6,24 +6,84 @@ Not made for end users
 
 ## Building locally
 
+To build elementaryOS locally, you need the following runtime dependencies:
+- podman
+- just
+- fzf (optional)
+- zstd
+
+First start by creating local signing keys with `just regenkey`
+To start a build, run `just do-daily` to start a build based on the daily ppa, or `just do-stabe` to start a stable ppa build.
+
+This should take between 20 and 30 minutes, following builds will be faster.
+
+It will result in a bootable iso.
+
+Local builds **CANNOT** use elementaryOS features, to test out new features make a PR, an ISO will be built by the CI/CD.
+
+
+### Lexicon
+
+elementaryOS atomic uses a bunch of new technologies you might never have heard from before.
+
+| Program          | Use                                                                                          | Docs                                                                           |
+|------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| mkosi            | Builds the OS image itself, the parition layout and signing keys                             | https://github.com/systemd/mkosi/blob/main/mkosi/resources/man/mkosi.1.md      |
+| repart           | Used to install OS images to disk at runtime or inspect them                                 | https://www.freedesktop.org/software/systemd/man/latest/systemd-repart.html    |
+| sysupdate        | Updates your system                                                                          | https://www.freedesktop.org/software/systemd/man/latest/systemd-sysupdate.html |
+| updatectl        | User-friendly CLI to sysupdate, also let's you enable features                               | https://www.freedesktop.org/software/systemd/man/latest/repart.d.html          |
+| sysexts          | Overlay over /usr, letting you modify /usr at runtime, without actually changing it          | https://www.freedesktop.org/software/systemd/man/latest/systemd-sysext.html    |
+| erofs            | True read-only filessysext with verity, used for /usr                                        | https://docs.kernel.org/filesystems/erofs.html                                 |
+| tmpfiles/factory | Tmpfiles let's you copy/link configs at runtime so they stay in sync with the expected image | https://www.freedesktop.org/software/systemd/man/latest/tmpfiles.d.html#       |
 
 ## Updates
+
+### Listing available updates and current version
+`sudo sysupdate list`
+
+### Updating to latest
+`sudo updatectl update` or `sudo sysupdate update`
+
+### Upgrade/Downgrade to specific version
+1. Get available release tag
+`sudo sysupdate list`, copy the full image version string
+2. Update
+`sudo sysupdate update {IMAGE_VERSION}`
+
+## Packages
+
+//TODO
 
 
 ## Enabling optional features
 
-## Tinkering
+To see available features, run : `sudo sysupdate features`
 
-### Partitions
+- Features starting with `ext-` are extra optional packages
+- Features starting with `driver-` are out-of-tree kernel modules
 
-### Update files
+To enable one, run `sudo updatectl enable --now {full-feature-name}`
+Then reboot.
 
-### SecureBoot
+Once enable, the feature will auto-update with the base system
+
+- ext-virt : Qemu and virt-related packages 
+- ext-devel : Packages required to develop elementaryOS itself, also include make, ninja and common build tools
+- driver-nvidia : Nvidia-open driver from Ubuntu Restricted
+- driver-broadcom: WL driver from Ubuntu Restricted
 
 ## Hardware support
 
+- UEFI only
+- 4gb ram minimum
+- 45gb disk mimimum
+- SSD (recommended)
+- TPM2 (optional)
+- SecureBoot (optional)
 
-## Whats new?
+### Proprietary support via features
+- Nvidia-Open (Only for modern-ish GPUs, see [compatible GPUs list](https://github.com/nvidia/open-gpu-kernel-modules#compatible-gpus))
+- Broadcom wifi
 
 
 ## Extra reading
@@ -35,7 +95,7 @@ https://secureblue.dev/faq#immutable
 https://0pointer.net/blog/fitting-everything-together.html
 
 ### Other similar projects to follow
-https://os.gnome.org/
-https://linux.kde.org/
-https://gitlab.postmarketos.org/postmarketOS/duranium-build
-https://github.com/zirconium-dev/zirconium
+- [GnomeOS](https://os.gnome.org/); Has a similar update mechanism, but build with buildstream, without mkosi
+- [KDELinux](https://linux.kde.org/); Built from ArchLinux with mkosi
+- [Nuraeco's Duranium](https://gitlab.postmarketos.org/postmarketOS/duranium-build); Build from nura with mkosi
+- [Zirconium](https://github.com/zirconium-dev/zirconium); Really similar to elementaryOS, but from Fedora
