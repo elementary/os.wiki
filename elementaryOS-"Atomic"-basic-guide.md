@@ -74,6 +74,8 @@ Once enable, the feature will auto-update with the base system
 
 ## Hardware support
 
+Requires a full disk to be wipe, same disk dual boot is not supported
+
 - UEFI only
 - 4gb ram minimum
 - 45gb disk mimimum
