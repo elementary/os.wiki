@@ -105,6 +105,7 @@ There should be a clear error
 
 ## Hardware support
 
+### Installation
 Requires a full disk to be wiped, same disk dual boot is not supported
 
 - UEFI only
@@ -114,10 +115,12 @@ Requires a full disk to be wiped, same disk dual boot is not supported
 - TPM2 (optional)
 - SecureBoot (optional)
 
+### Flashing
 For flashing, an USB3 is highly recommended, USB2 will work, but will take quite a long time.
 The USB drive must be at least 8GB, and flashed with a standard flashing app (no Ventoy or similar).
 [Impression](https://flathub.org/en/apps/io.gitlab.adhami3310.Impression) is well tested with elementaryOS atomic.
 Others, like BalenaEtcher, FedoraWriter and many more should also work.
+
 
 ### Proprietary support via features
 - Nvidia-Open (Only for modern-ish GPUs, see [compatible GPUs list](https://github.com/nvidia/open-gpu-kernel-modules#compatible-gpus))
