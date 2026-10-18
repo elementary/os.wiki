@@ -1,6 +1,6 @@
 # elementaryOS Atomic basic guide
 
-WIP in progress guide for contributors and technical users.
+Work-in-progress guide for contributors and technical users.
 Not made for end users
 
 
@@ -19,7 +19,7 @@ This should take between 20 and 30 minutes, following builds will be faster.
 
 It will result in a bootable iso.
 
-Local builds **CANNOT** use elementaryOS features, to test out new features make a PR, an ISO will be built by the CI/CD.
+Local builds **CANNOT** use elementaryOS features, to test out a new feature make a PR, an ISO will be built by the CI/CD.
 
 
 ### Lexicon
@@ -99,7 +99,7 @@ Once enable, the feature will auto-update with the base system
 - driver-nvidia : Nvidia-open driver from Ubuntu Restricted
 - driver-broadcom: WL driver from Ubuntu Restricted
 
-### Debugging feature installation (no such target or similar)
+### Debugging features installation (no such target or similar)
 Directly after running `sudo updatectl enable --now {feature}`, run `sudo systemctl status systemd-sysupdated`.
 There should be a clear error
 
