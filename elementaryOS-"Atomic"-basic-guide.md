@@ -127,6 +127,12 @@ Others, like BalenaEtcher, FedoraWriter and many more should also work.
 - Broadcom wifi
 
 
+## Debugging
+
+### Disabling all sysexts before startup
+In systemd-boot, press `e` to edit the current entry, and add the `systemd.mask=systemd-sysext.service` option
+
+
 ## Extra reading
 
 ### Is atomic the same as immutable?
