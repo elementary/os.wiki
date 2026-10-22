@@ -80,6 +80,36 @@ AppImages are not supported.
 "Modern" AppImages using fuse3 will work like on any other distro.
 Legacy type2 AppImage will usually not work at all.
 
+### Virtualization (host)
+To run VMs, you have three options:
+
+#### Virt-Manager (Flatpak)
+The virt-manager flatpak is really easy to install, but is limited:
+
+- No host network (session networking)
+- USB and devices passthrough can be problematic without custom udev/polkit rules
+
+Install (flathub):
+```
+flatpak install org.virt_manager.virt_manager org.virt_manager.virt_manager.Extension.Qemu
+```
+
+If no qemu sessions show up in virt-manager, run 
+```
+flatpak run org.virt_manager.virt-manager -c "qemu:///session" --show-host-summary
+```
+and check `Autoconnect`
+
+#### Boxes (Flatpak)
+
+Gnome Boxes is available on flathub: https://flathub.org/en/apps/org.gnome.Boxes
+
+#### Virtualization System Extension
+
+The extension only comes with the services and cli tool.
+Install virt-manager (GUI only) from flatpak, and connect it to the extension qemu.
+
+This has all qemu fonctionalities
 
 
 ## Enabling optional features
