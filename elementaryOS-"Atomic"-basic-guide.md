@@ -126,11 +126,38 @@ Others, like BalenaEtcher, FedoraWriter and many more should also work.
 - Nvidia-Open (Only for modern-ish GPUs, see [compatible GPUs list](https://github.com/nvidia/open-gpu-kernel-modules#compatible-gpus))
 - Broadcom wifi
 
+### Adding boot arguments
+> This is incomplete and untested, help wanted
+Check this for now:
+https://gitlab.gnome.org/GNOME/gnome-build-meta/-/snippets/7081
+
 
 ## Debugging
 
 ### Disabling all sysexts before startup
 In systemd-boot, press `e` to edit the current entry, and add the `systemd.mask=systemd-sysext.service` option
+
+## Changing release variant
+This is to switch between daily, proposed and stable
+This is **not** recommended outside of debugging
+> While you *can* switch to daily images with this method, please still consider [sponsoring elementary](https://github.com/sponsors/elementary) so we can keep making them!
+
+1. Get a root shell
+```
+run0
+```
+
+2. Set your new variant (daily, proposed or stable)
+```
+NEW_STREAM=stable
+cp /etc/os-release /tmp/os-release
+sed -i "s/^VARIANT_ID=.*/VARIANT_ID=${NEW_STREAM}/" /tmp/os-release
+```
+
+3. Update to the new variant
+```
+SYSTEMD_OS_RELEASE=/tmp/os-release sysupdate update
+```
 
 
 ## Extra reading
