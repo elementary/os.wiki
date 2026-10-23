@@ -167,7 +167,28 @@ https://gitlab.gnome.org/GNOME/gnome-build-meta/-/snippets/7081
 ### Disabling all sysexts before startup
 In systemd-boot, press `e` to edit the current entry, and add the `systemd.mask=systemd-sysext.service` option
 
-## Changing release variant
+### Enable usroverlay
+Enabling an usroverlay can be usefull for testing configurations or software than must be installed in /usr.
+This may result in catastrophic failures, use at your own risk.
+
+Create a new mutable overlay:
+```
+sudo systemd-sysext unmerge
+sudo mkdir -p /var/lib/extensions.mutable/usr
+sudo systemd-sysext merge --mutable=yes
+```
+
+You can now add/modify files in `/usr`, they are stored in `/var/lib/extensions.mutable/usr`.
+
+Delete that overlay (and all it's data):
+```
+sudo rm -rf /var/lib/extensions.mutable/
+sudo systemd-sysext refresh
+```
+
+
+
+### Changing release variant
 This is to switch between daily, proposed and stable
 This is **not** recommended outside of debugging
 > While you *can* switch to daily images with this method, please still consider [sponsoring elementary](https://github.com/sponsors/elementary) so we can keep making them!
