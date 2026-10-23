@@ -171,10 +171,11 @@ In systemd-boot, press `e` to edit the current entry, and add the `systemd.mask=
 Enabling an usroverlay can be usefull for testing configurations or software than must be installed in /usr.
 This may result in catastrophic failures, use at your own risk.
 
-Create a new mutable overlay:
+Create a mutable overlay:
+> You can also make it persist across reboot by creating /var/lib/extensions.mutable/usr instead
 ```
 sudo systemd-sysext unmerge
-sudo mkdir -p /var/lib/extensions.mutable/usr
+sudo mkdir -p /run/extensions.mutable/usr
 sudo systemd-sysext merge --mutable=yes
 ```
 
@@ -185,8 +186,6 @@ Delete that overlay (and all it's data):
 sudo rm -rf /var/lib/extensions.mutable/
 sudo systemd-sysext refresh
 ```
-
-
 
 ### Changing release variant
 This is to switch between daily, proposed and stable
