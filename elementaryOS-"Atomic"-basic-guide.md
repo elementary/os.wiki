@@ -188,6 +188,28 @@ sudo rm -rf /var/lib/extensions.mutable/
 sudo systemd-sysext refresh
 ```
 
+#### Installing ephemeral APT packages
+
+> Warning: Installing APT packages might mess up your system by adding files to /etc
+> This is ONLY for debuging and elementaryOS devs, NOT for package management
+
+First, enable an [ephemeral mutable sysext](https://github.com/elementary/os/wiki/elementaryOS-%22Atomic%22-basic-guide#enable-usroverlay)
+
+Then:
+> You must re-run this after each upgrade to re-sync the package DB
+```
+sudo addgroup --system ssl-cert
+sudo rm -rf /var/lib/dpkg
+sudo tar -xzvf /usr/share/factory/dpkg/dpkg.tar.gz -C /
+sudo /usr/bin/apt update
+```
+
+You can now test out packages that will be auto-discarded on reboot </br>
+
+`sudo /usr/bin/apt install cowsay`
+
+
+
 ### Common errors
 
 #### Failed to resolve $BOOT: Required key not available
