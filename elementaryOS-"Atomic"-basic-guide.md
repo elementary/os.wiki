@@ -187,6 +187,17 @@ sudo rm -rf /var/lib/extensions.mutable/
 sudo systemd-sysext refresh
 ```
 
+### Common errors
+
+#### Failed to resolve $BOOT: Required key not available
+
+EFI wasnt mounted properly at boot
+```
+sudo mkdir -p /efi
+sudo mount /dev/nvme0n1p1 /efi
+sudo systemd-sysupdate list
+```
+
 ### Changing release variant
 This is to switch between daily, proposed and stable
 This is **not** recommended outside of debugging
