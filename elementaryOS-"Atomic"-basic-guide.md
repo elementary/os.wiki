@@ -26,6 +26,9 @@ Local builds **CANNOT** use elementaryOS features, to test out a new feature mak
 
 elementaryOS atomic uses a bunch of new technologies you might never have heard from before.
 
+<details>
+<summary>Open Lexicon</summary>
+
 | Program          | Use                                                                                          | Docs                                                                           |
 |------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
 | mkosi            | Builds the OS image itself, the parition layout and signing keys                             | https://github.com/systemd/mkosi/blob/main/mkosi/resources/man/mkosi.1.md      |
@@ -35,6 +38,8 @@ elementaryOS atomic uses a bunch of new technologies you might never have heard 
 | sysexts          | Overlay over /usr, letting you modify /usr at runtime, without actually changing it          | https://www.freedesktop.org/software/systemd/man/latest/systemd-sysext.html    |
 | erofs            | True read-only filessysext with verity, used for /usr                                        | https://docs.kernel.org/filesystems/erofs.html                                 |
 | tmpfiles/factory | Tmpfiles let's you copy/link configs at runtime so they stay in sync with the expected image | https://www.freedesktop.org/software/systemd/man/latest/tmpfiles.d.html#       |
+
+</details>
 
 ## Updates
 
@@ -129,10 +134,6 @@ Once enable, the feature will auto-update with the base system
 - driver-nvidia : Nvidia-open driver from Ubuntu Restricted
 - driver-broadcom: WL driver from Ubuntu Restricted
 
-### Debugging features installation (no such target or similar)
-Directly after running `sudo updatectl enable --now {feature}`, run `sudo systemctl status systemd-sysupdated`.
-There should be a clear error
-
 ## Hardware support
 
 ### Installation
@@ -197,6 +198,11 @@ sudo mkdir -p /efi
 sudo mount /dev/nvme0n1p1 /efi
 sudo systemd-sysupdate list
 ```
+
+### No such target (updating/installing features)
+
+Directly after running `sudo updatectl enable --now {feature}`, run `sudo systemctl status systemd-sysupdated`.
+There should be a clear error
 
 ### Changing release variant
 This is to switch between daily, proposed and stable
