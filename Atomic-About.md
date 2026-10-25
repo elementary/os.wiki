@@ -5,7 +5,18 @@ Not made for end users
 
 ## Why atomic?
 
-//TODO
+Atomic distributions abstracts away the Ubuntu core and classical package management for modern and sandboxed packages.
+Packages and no longer simply shoved into your root system, they are independent from your host system.
+
+elementary Atomic focuses on AppCenter and Flathub to provide an easy click-and-install experience.
+
+Don't let this affect your tinkering! </br>
+- Other package management methods are also available
+- / is fully writable (except /usr)
+- /usr/local is writable
+- Sysext exists to modify your /usr at runtime
+- Podman is installed ootb, and virtualization can be set up
+- Most things can still be tweaked from your home or /etc
 
 ### Lexicon
 
@@ -32,12 +43,12 @@ elementaryOS atomic uses a bunch of new technologies you might never have heard 
 ### Is atomic the same as immutable?
 https://secureblue.dev/faq#immutable
 
-### More about how atomic distro should be made
+### How atomic distros should be made
 https://0pointer.net/blog/fitting-everything-together.html
 
 ### Similar projects to follow
 
 - [GnomeOS](https://os.gnome.org/); Has a similar update mechanism, but build with buildstream, without mkosi
 - [KDELinux](https://linux.kde.org/); Built from ArchLinux with mkosi
-- [Nuraeco's Duranium](https://gitlab.postmarketos.org/postmarketOS/duranium-build); Build from nura with mkosi
-- [Zirconium](https://github.com/zirconium-dev/zirconium); Really similar to elementaryOS, but from Fedora
+- [Nuraeco's Duranium](https://gitlab.postmarketos.org/postmarketOS/duranium-build); Build from nura repos with mkosi
+- [Zirconium](https://github.com/zirconium-dev/zirconium); Really similar to elementaryOS, but with Fedora/Niri
