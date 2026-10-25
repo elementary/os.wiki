@@ -13,7 +13,7 @@
 
 # Atomic Wiki
 - [About](./Atomic-About)
-- [Building](./Updates-Packages)
+- [Building](./Atomic-Building)
 - [Updates & package management](./Updates-Packages)
 - [Hardware & Installation](./Atomic-Hardware)
 - [Debugging](./Atomic-Debgging)
