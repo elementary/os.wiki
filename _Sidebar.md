@@ -11,7 +11,7 @@
 - [Launchpad PPAs](./Launchpad-PPAs)
 - [Bootstrapping a new OS version](Preparing-a-new-release-based-on-a-new-Ubuntu-codename)
 
-# Atomic
+# Atomic Wiki
 - [About](./Atomic-About)
 - [Building](./Updates-Packages)
 - [Updates & package management](./Updates-Packages)
