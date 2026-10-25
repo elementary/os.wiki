@@ -248,6 +248,20 @@ sed -i "s/^VARIANT_ID=.*/VARIANT_ID=${NEW_STREAM}/" /tmp/os-release
 SYSTEMD_OS_RELEASE=/tmp/os-release sysupdate update
 ```
 
+## Security
+
+### Auto-unlock ssh keyring on login
+> Make sure you understand the security implication first
+
+1. Install secret-tools (ex: from brew.sh)
+`brew install libsecret`
+
+2. Enable auto-unlock for key
+`secret-tool store --label="Unlock password for: id_edxxxx" unique "ssh-store:$HOME/.ssh/id_edxxxx"`
+
+### TPM2
+WIP
+
 
 ## Extra reading
 
