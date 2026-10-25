@@ -26,3 +26,18 @@ Others, like BalenaEtcher, FedoraWriter and many more should also work.
 > This is incomplete and untested, help wanted
 Check this for now:
 https://gitlab.gnome.org/GNOME/gnome-build-meta/-/snippets/7081
+
+
+## Security
+
+### Auto-unlock ssh keyring on login
+> Make sure you understand the security implication first
+
+1. Install secret-tools (ex: from brew.sh)
+`brew install libsecret`
+
+2. Enable auto-unlock for key
+`secret-tool store --label="Unlock password for: id_edxxxx" unique "ssh-store:$HOME/.ssh/id_edxxxx"`
+
+### TPM2
+WIP
