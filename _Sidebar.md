@@ -11,6 +11,13 @@
 - [Launchpad PPAs](./Launchpad-PPAs)
 - [Bootstrapping a new OS version](Preparing-a-new-release-based-on-a-new-Ubuntu-codename)
 
+# Atomic
+- [About](./Atomic-About)
+- [Building](./Updates-Packages)
+- [Updates & package management](./Updates-Packages)
+- [Hardware & Installation](./Atomic-Hardware)
+- [Debugging](./Atomic-Debgging)
+
 # OEMs
 
 - [OEM Recommendations](./OEM-Recommendations)
