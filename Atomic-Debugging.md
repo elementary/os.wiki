@@ -8,18 +8,18 @@ Enabling an usroverlay can be usefull for testing configurations or software tha
 This may result in catastrophic failures, use at your own risk.
 
 Create a mutable overlay:
-> You can also make it persist across reboot by creating /var/lib/extensions.mutable/usr instead
+> You can also make it persist across reboot with `/var/lib/extensions.mutable/usr` instead of `/run/extensions.mutable/usr`
 ```
 sudo systemd-sysext unmerge
 sudo mkdir -p /run/extensions.mutable/usr
 sudo systemd-sysext merge --mutable=yes
 ```
 
-You can now add/modify files in `/usr`, they are stored in `/var/lib/extensions.mutable/usr`.
+You can now add/modify files in `/usr`, they are stored in `/run/extensions.mutable/usr`.
 
 Delete that overlay (and all it's data):
 ```
-sudo rm -rf /var/lib/extensions.mutable/
+sudo rm -rf /run/extensions.mutable/
 sudo systemd-sysext refresh
 ```
 
