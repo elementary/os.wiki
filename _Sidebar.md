@@ -16,7 +16,7 @@
 - [Building & Contrib](./Atomic-Building)
 - [Updates & package management](./Updates-Packages)
 - [Hardware & Installation](./Atomic-Hardware)
-- [Debugging](./Atomic-Debgging)
+- [Debugging](./Atomic-Debugging)
 
 # OEMs
 
