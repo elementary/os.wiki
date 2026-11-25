@@ -24,15 +24,14 @@ AppCenter and Flathub are enabled by default
 
 ### CLI and dev tools
 
-There are no preinstalled CLI package manager on elementary, you must bring your own!
-
-- [LinuxBrew](https://docs.brew.sh/Homebrew-on-Linux) (Recommended)
-- [Distrobox](https://distrobox.it/) (Preinstalled)
+There are no preinstalled CLI package manager on elementary, you can pick your favorite one!
 
 #### ✅ LinuxBrew
 > [Install brew](https://brew.sh/)
 
-Linuxbrew is the recommended option, it will install it's own package in /home/linuxbrew.
+Linuxbrew is the recommended option, it will install its package in /home/linuxbrew.
+
+Packages are unsandboxed, and might affect the host system in unforeseen ways.
 
 #### ✅📥 Distrobox
 > [Read the doc](https://distrobox.it/)
