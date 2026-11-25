@@ -24,21 +24,36 @@ AppCenter and Flathub are enabled by default
 
 ### CLI and dev tools
 
-CLI package managers on elementaryOS are WIP, but you can use the following:
+There are no preinstalled CLI package manager on elementary, you must bring your own!
 
 - [LinuxBrew](https://docs.brew.sh/Homebrew-on-Linux) (Recommended)
 - [Distrobox](https://distrobox.it/) (Preinstalled)
 
-### Other formats
+#### ✅ LinuxBrew
+> [Install brew](https://brew.sh/)
 
-### Snaps
-Snaps are explicitly removed, not supported and cannot be installed.
+Linuxbrew is the recommended option, it will install it's own package in /home/linuxbrew.
 
-### NixPkgs
-Vanilla NixPkgs or Lix do works, but are not tested, supported or recommended. </br>
-This is only here so no one asks.
+#### ✅📥 Distrobox
+> [Read the doc](https://distrobox.it/)
 
-### AppImages
+Distrobox is preinstalled with podman
+
+Distrobox installs packages in persistent containers, your home, graphical access and more will be shared.
+
+#### ✅ Coldbrew
+> [Install coldbrew](https://gitlab.nura.eco/nura/coldbrew)
+
+Similar to distrobox, but using bwrap instead of podman containers. It only supports alpine (musl) packages.
+
+#### ⚠️ Nix
+> [Install Nix](https://nixos.org/download/)
+> [Install Lix](https://lix.systems/install/)
+> [Install Guix](https://guix.gnu.org/manual/stable/en/html_node/Binary-Installation.html)
+
+Vanilla NixPkgs, Lix or Guix should install, but are not tested, supported or recommended. </br>
+
+#### ⚠️ AppImages
 AppImages are not supported.
 
 "Modern" AppImages using fuse3 (or bundled fuse) will work like on any other distro. </br>
@@ -47,6 +62,9 @@ Legacy fuse2 AppImage will **not** work at all. </br>
 
 Check if your AppImage is still using fuse2 with `grep -a "libfuse.so.2" ./appname.AppImage` </br>
 If you get `error loading symbol from libfuse.so.2`, this application is not compatible with elementary OS.
+
+#### ⛔ Snaps
+Snaps are explicitly removed, not supported and cannot be installed.
 
 
 ## Virtualization (host)
