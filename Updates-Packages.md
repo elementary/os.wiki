@@ -37,7 +37,7 @@ Linuxbrew is the recommended option, it will install it's own package in /home/l
 #### ✅📥 Distrobox
 > [Read the doc](https://distrobox.it/)
 
-Distrobox is preinstalled with podman
+Distrobox is preinstalled on elementaryOS9 and newer
 
 Distrobox installs packages in persistent containers, your home, graphical access and more will be shared.
 
