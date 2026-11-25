@@ -26,6 +26,8 @@ AppCenter and Flathub are enabled by default
 
 There are no preinstalled CLI package manager on elementary, you can pick your favorite one!
 
+> These are all optional tools developed by external organisations and may not be endorsed by elementary.
+
 #### ✅ LinuxBrew
 > [Install brew](https://brew.sh/)
 
@@ -44,6 +46,11 @@ Distrobox installs packages in persistent containers, your home, graphical acces
 > [Install coldbrew](https://gitlab.nura.eco/nura/coldbrew)
 
 Similar to distrobox, but using bwrap instead of podman containers. It only supports alpine (musl) packages.
+
+#### ✅ Mise
+> [Install mise](https://mise.jdx.dev/installing-mise.html)
+
+Let's you install per-projects dependencies and cli tools.
 
 #### ⚠️ Nix
 > [Install Nix](https://nixos.org/download/)
