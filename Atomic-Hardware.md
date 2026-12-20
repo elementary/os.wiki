@@ -2,7 +2,7 @@
 
 ## Pre-Release installation
 
-There is currently no GUI installer for elementary OS 9 Atomic, to install, get an ISO (the same as classic), switch to a TTY or terminal, then type in `run0 elementary-install`.
+There is currently no GUI installer for elementary OS 9 Atomic, to install, get an ISO (the same as classic), switch to a TTY or terminal, then type in `sudo elementary-install`.
 
 
 ## Installation
